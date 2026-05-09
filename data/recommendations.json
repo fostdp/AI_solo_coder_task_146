@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1778314492468,
+    "timestamp": "2026-05-09T08:14:52.468Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 70.26666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.2026666666666666
+  },
+  {
+    "id": 1778314495485,
+    "timestamp": "2026-05-09T08:14:55.485Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 70.83333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.208333333333333
+  },
+  {
+    "id": 1778314498497,
+    "timestamp": "2026-05-09T08:14:58.497Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 70.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.2043333333333335
+  },
+  {
+    "id": 1778314501507,
+    "timestamp": "2026-05-09T08:15:01.507Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.3
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.193
+  },
+  {
+    "id": 1778314504509,
+    "timestamp": "2026-05-09T08:15:04.509Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.93333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1893333333333334
+  },
+  {
+    "id": 1778314507519,
+    "timestamp": "2026-05-09T08:15:07.519Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1836666666666664
+  },
+  {
+    "id": 1778314510520,
+    "timestamp": "2026-05-09T08:15:10.520Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1843333333333335
+  },
+  {
+    "id": 1778314513518,
+    "timestamp": "2026-05-09T08:15:13.518Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.7
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.177
+  },
+  {
+    "id": 1778314516533,
+    "timestamp": "2026-05-09T08:15:16.533Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.23333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1723333333333334
+  },
+  {
+    "id": 1778314519539,
+    "timestamp": "2026-05-09T08:15:19.539Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.3
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.173
+  },
+  {
+    "id": 1778314522683,
+    "timestamp": "2026-05-09T08:15:22.683Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.6
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.166
+  },
+  {
+    "id": 1778314525637,
+    "timestamp": "2026-05-09T08:15:25.637Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.86666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1686666666666667
+  },
+  {
+    "id": 1778314528619,
+    "timestamp": "2026-05-09T08:15:28.619Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.2
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.172
+  },
+  {
+    "id": 1778314531629,
+    "timestamp": "2026-05-09T08:15:31.629Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1743333333333332
+  },
+  {
+    "id": 1778314534706,
+    "timestamp": "2026-05-09T08:15:34.706Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.3
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.173
+  },
+  {
+    "id": 1778314537675,
+    "timestamp": "2026-05-09T08:15:37.675Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.17
+  },
+  {
+    "id": 1778314540673,
+    "timestamp": "2026-05-09T08:15:40.673Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.73333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1773333333333333
+  },
+  {
+    "id": 1778314543711,
+    "timestamp": "2026-05-09T08:15:43.711Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.06666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1806666666666668
+  },
+  {
+    "id": 1778314546701,
+    "timestamp": "2026-05-09T08:15:46.701Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.93333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.179333333333333
+  },
+  {
+    "id": 1778314549708,
+    "timestamp": "2026-05-09T08:15:49.708Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.2
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.172
+  },
+  {
+    "id": 1778314552748,
+    "timestamp": "2026-05-09T08:15:52.748Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.163666666666667
+  },
+  {
+    "id": 1778314555740,
+    "timestamp": "2026-05-09T08:15:55.740Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.6
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1559999999999997
+  },
+  {
+    "id": 1778314558757,
+    "timestamp": "2026-05-09T08:15:58.757Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.33333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1533333333333333
+  },
+  {
+    "id": 1778314561759,
+    "timestamp": "2026-05-09T08:16:01.759Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 64.73333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.147333333333333
+  },
+  {
+    "id": 1778314564762,
+    "timestamp": "2026-05-09T08:16:04.762Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.16666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.151666666666667
+  },
+  {
+    "id": 1778314567771,
+    "timestamp": "2026-05-09T08:16:07.771Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1536666666666666
+  },
+  {
+    "id": 1778314570770,
+    "timestamp": "2026-05-09T08:16:10.770Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 64.13333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1413333333333333
+  },
+  {
+    "id": 1778314573779,
+    "timestamp": "2026-05-09T08:16:13.779Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 64.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1443333333333334
+  },
+  {
+    "id": 1778314576777,
+    "timestamp": "2026-05-09T08:16:16.777Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.7
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.157
+  },
+  {
+    "id": 1778314579797,
+    "timestamp": "2026-05-09T08:16:19.797Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.6
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1559999999999997
+  },
+  {
+    "id": 1778314582807,
+    "timestamp": "2026-05-09T08:16:22.807Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1603333333333334
+  },
+  {
+    "id": 1778314585809,
+    "timestamp": "2026-05-09T08:16:25.809Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.56666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.155666666666667
+  },
+  {
+    "id": 1778314588823,
+    "timestamp": "2026-05-09T08:16:28.823Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.3
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.163
+  },
+  {
+    "id": 1778314591868,
+    "timestamp": "2026-05-09T08:16:31.868Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.17
+  },
+  {
+    "id": 1778314594843,
+    "timestamp": "2026-05-09T08:16:34.843Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1703333333333332
+  },
+  {
+    "id": 1778314597838,
+    "timestamp": "2026-05-09T08:16:37.838Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1736666666666666
+  },
+  {
+    "id": 1778314600842,
+    "timestamp": "2026-05-09T08:16:40.842Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.13333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1713333333333336
+  },
+  {
+    "id": 1778314603842,
+    "timestamp": "2026-05-09T08:16:43.842Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.18
+  },
+  {
+    "id": 1778314606856,
+    "timestamp": "2026-05-09T08:16:46.856Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.2
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.182
+  },
+  {
+    "id": 1778314609934,
+    "timestamp": "2026-05-09T08:16:49.934Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.56666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1756666666666664
+  },
+  {
+    "id": 1778314612905,
+    "timestamp": "2026-05-09T08:16:52.905Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.86666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1886666666666668
+  },
+  {
+    "id": 1778314615989,
+    "timestamp": "2026-05-09T08:16:55.989Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.18
+  },
+  {
+    "id": 1778314618926,
+    "timestamp": "2026-05-09T08:16:58.926Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.83333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1783333333333332
+  },
+  {
+    "id": 1778314621937,
+    "timestamp": "2026-05-09T08:17:01.937Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.86666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1786666666666665
+  },
+  {
+    "id": 1778314624948,
+    "timestamp": "2026-05-09T08:17:04.948Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.56666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1756666666666664
+  },
+  {
+    "id": 1778314627953,
+    "timestamp": "2026-05-09T08:17:07.953Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.23333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1723333333333334
+  },
+  {
+    "id": 1778314630968,
+    "timestamp": "2026-05-09T08:17:10.968Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1743333333333332
+  },
+  {
+    "id": 1778314633970,
+    "timestamp": "2026-05-09T08:17:13.970Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.4
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.174
+  },
+  {
+    "id": 1778314636972,
+    "timestamp": "2026-05-09T08:17:16.972Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.1
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.171
+  },
+  {
+    "id": 1778314639992,
+    "timestamp": "2026-05-09T08:17:19.992Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.18
+  },
+  {
+    "id": 1778314642991,
+    "timestamp": "2026-05-09T08:17:22.991Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.9
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.189
+  },
+  {
+    "id": 1778314646175,
+    "timestamp": "2026-05-09T08:17:26.175Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.06666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1906666666666665
+  },
+  {
+    "id": 1778314649101,
+    "timestamp": "2026-05-09T08:17:29.101Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.76666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1976666666666667
+  },
+  {
+    "id": 1778314652106,
+    "timestamp": "2026-05-09T08:17:32.106Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 70.5
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.205
+  },
+  {
+    "id": 1778314655110,
+    "timestamp": "2026-05-09T08:17:35.110Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 71.06666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.2106666666666666
+  },
+  {
+    "id": 1778314658119,
+    "timestamp": "2026-05-09T08:17:38.119Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 71.4
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.214
+  },
+  {
+    "id": 1778314661130,
+    "timestamp": "2026-05-09T08:17:41.130Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 71.73333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.2173333333333334
+  },
+  {
+    "id": 1778314664143,
+    "timestamp": "2026-05-09T08:17:44.143Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 71.1
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.211
+  },
+  {
+    "id": 1778314667205,
+    "timestamp": "2026-05-09T08:17:47.205Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 70.06666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.2006666666666668
+  },
+  {
+    "id": 1778314670194,
+    "timestamp": "2026-05-09T08:17:50.194Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.43333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1943333333333332
+  },
+  {
+    "id": 1778314673205,
+    "timestamp": "2026-05-09T08:17:53.205Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.26666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1926666666666668
+  },
+  {
+    "id": 1778314676223,
+    "timestamp": "2026-05-09T08:17:56.223Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.13333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1913333333333336
+  },
+  {
+    "id": 1778314679224,
+    "timestamp": "2026-05-09T08:17:59.224Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.33333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.183333333333333
+  },
+  {
+    "id": 1778314682495,
+    "timestamp": "2026-05-09T08:18:02.495Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.5
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.185
+  },
+  {
+    "id": 1778314685363,
+    "timestamp": "2026-05-09T08:18:05.363Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.73333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.187333333333333
+  },
+  {
+    "id": 1778314688357,
+    "timestamp": "2026-05-09T08:18:08.357Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.13333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1813333333333333
+  },
+  {
+    "id": 1778314691378,
+    "timestamp": "2026-05-09T08:18:11.378Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.46666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1846666666666668
+  },
+  {
+    "id": 1778314694362,
+    "timestamp": "2026-05-09T08:18:14.362Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.26666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1726666666666667
+  },
+  {
+    "id": 1778314697391,
+    "timestamp": "2026-05-09T08:18:17.391Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1736666666666666
+  },
+  {
+    "id": 1778314700420,
+    "timestamp": "2026-05-09T08:18:20.420Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.46666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1746666666666665
+  },
+  {
+    "id": 1778314703380,
+    "timestamp": "2026-05-09T08:18:23.380Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.73333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1673333333333336
+  },
+  {
+    "id": 1778314706397,
+    "timestamp": "2026-05-09T08:18:26.397Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.7
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.167
+  },
+  {
+    "id": 1778314709412,
+    "timestamp": "2026-05-09T08:18:29.412Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1703333333333332
+  },
+  {
+    "id": 1778314712406,
+    "timestamp": "2026-05-09T08:18:32.406Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1736666666666666
+  },
+  {
+    "id": 1778314715426,
+    "timestamp": "2026-05-09T08:18:35.426Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.33333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1733333333333333
+  },
+  {
+    "id": 1778314718444,
+    "timestamp": "2026-05-09T08:18:38.444Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.8
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.178
+  },
+  {
+    "id": 1778314721427,
+    "timestamp": "2026-05-09T08:18:41.427Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.26666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1726666666666667
+  },
+  {
+    "id": 1778314724428,
+    "timestamp": "2026-05-09T08:18:44.428Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.16666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.171666666666667
+  },
+  {
+    "id": 1778314727429,
+    "timestamp": "2026-05-09T08:18:47.429Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.9
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1790000000000003
+  },
+  {
+    "id": 1778314730443,
+    "timestamp": "2026-05-09T08:18:50.443Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.66666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.166666666666667
+  },
+  {
+    "id": 1778314733529,
+    "timestamp": "2026-05-09T08:18:53.529Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.53333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1653333333333333
+  },
+  {
+    "id": 1778314736449,
+    "timestamp": "2026-05-09T08:18:56.449Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.7
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.167
+  },
+  {
+    "id": 1778314739456,
+    "timestamp": "2026-05-09T08:18:59.456Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.1
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.161
+  },
+  {
+    "id": 1778314742466,
+    "timestamp": "2026-05-09T08:19:02.466Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1603333333333334
+  },
+  {
+    "id": 1778314745461,
+    "timestamp": "2026-05-09T08:19:05.461Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.06666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1606666666666667
+  },
+  {
+    "id": 1778314748460,
+    "timestamp": "2026-05-09T08:19:08.460Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 65.86666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1586666666666665
+  },
+  {
+    "id": 1778314751475,
+    "timestamp": "2026-05-09T08:19:11.475Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 66.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1603333333333334
+  },
+  {
+    "id": 1778314754488,
+    "timestamp": "2026-05-09T08:19:14.488Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.03333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1703333333333332
+  },
+  {
+    "id": 1778314757488,
+    "timestamp": "2026-05-09T08:19:17.488Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.1
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.181
+  },
+  {
+    "id": 1778314760490,
+    "timestamp": "2026-05-09T08:19:20.490Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.86666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1886666666666668
+  },
+  {
+    "id": 1778314763489,
+    "timestamp": "2026-05-09T08:19:23.489Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.5
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.185
+  },
+  {
+    "id": 1778314766496,
+    "timestamp": "2026-05-09T08:19:26.496Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.33333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.183333333333333
+  },
+  {
+    "id": 1778314769508,
+    "timestamp": "2026-05-09T08:19:29.508Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.53333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1853333333333333
+  },
+  {
+    "id": 1778314772516,
+    "timestamp": "2026-05-09T08:19:32.516Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.93333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.179333333333333
+  },
+  {
+    "id": 1778314775617,
+    "timestamp": "2026-05-09T08:19:35.617Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 67.93333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.179333333333333
+  },
+  {
+    "id": 1778314778543,
+    "timestamp": "2026-05-09T08:19:38.543Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.46666666666667
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1846666666666668
+  },
+  {
+    "id": 1778314781542,
+    "timestamp": "2026-05-09T08:19:41.542Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.36666666666666
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1836666666666664
+  },
+  {
+    "id": 1778314784547,
+    "timestamp": "2026-05-09T08:19:44.547Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 69.1
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.191
+  },
+  {
+    "id": 1778314787554,
+    "timestamp": "2026-05-09T08:19:47.554Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.93333333333334
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1893333333333334
+  },
+  {
+    "id": 1778314790596,
+    "timestamp": "2026-05-09T08:19:50.596Z",
+    "bestHours": [
+      {
+        "hour": 16,
+        "avgActivity": 68.83333333333333
+      }
+    ],
+    "confidence": 10,
+    "suggestedAmount": 3.1883333333333335
+  }
+]

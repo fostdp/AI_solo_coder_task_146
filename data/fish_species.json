@@ -1,0 +1,208 @@
+[
+  {
+    "id": "goldfish",
+    "name": "金鱼",
+    "scientificName": "Carassius auratus",
+    "image": "🐠",
+    "description": "最常见的观赏鱼，适应性强",
+    "waterParams": {
+      "tempRange": [
+        18,
+        28
+      ],
+      "phRange": [
+        6.5,
+        8
+      ],
+      "hardnessRange": [
+        5,
+        19
+      ]
+    },
+    "feeding": {
+      "preferredFoods": [
+        "颗粒饲料",
+        "红虫",
+        "水蚤"
+      ],
+      "feedingFrequency": "每日2次",
+      "amountPerFeed": "适量，5分钟内吃完",
+      "recommendedFoods": [
+        {
+          "brand": "统一",
+          "type": "金鱼专用颗粒",
+          "rating": 4.8
+        },
+        {
+          "brand": "神阳",
+          "type": "胚芽饲料",
+          "rating": 4.7
+        }
+      ]
+    },
+    "behavior": {
+      "activityLevel": "medium",
+      "social": "peaceful",
+      "tankSize": "20L以上"
+    },
+    "commonDiseases": [
+      "白点病",
+      "水霉病",
+      "肠炎"
+    ]
+  },
+  {
+    "id": "guppy",
+    "name": "孔雀鱼",
+    "scientificName": "Poecilia reticulata",
+    "image": "🐟",
+    "description": "色彩斑斓，容易繁殖的热带鱼",
+    "waterParams": {
+      "tempRange": [
+        22,
+        28
+      ],
+      "phRange": [
+        7,
+        8.5
+      ],
+      "hardnessRange": [
+        8,
+        12
+      ]
+    },
+    "feeding": {
+      "preferredFoods": [
+        "薄片饲料",
+        "丰年虾",
+        "微颗粒"
+      ],
+      "feedingFrequency": "每日2-3次",
+      "amountPerFeed": "少量多次",
+      "recommendedFoods": [
+        {
+          "brand": "Tetra",
+          "type": "薄片饲料",
+          "rating": 4.6
+        },
+        {
+          "brand": "高够力",
+          "type": "小型鱼专用",
+          "rating": 4.8
+        }
+      ]
+    },
+    "behavior": {
+      "activityLevel": "high",
+      "social": "peaceful",
+      "tankSize": "10L以上"
+    },
+    "commonDiseases": [
+      "白点病",
+      "烂尾病"
+    ]
+  },
+  {
+    "id": "betta",
+    "name": "斗鱼",
+    "scientificName": "Betta splendens",
+    "image": "🐡",
+    "description": "华丽的热带鱼，雄性攻击性强",
+    "waterParams": {
+      "tempRange": [
+        24,
+        30
+      ],
+      "phRange": [
+        6,
+        7.5
+      ],
+      "hardnessRange": [
+        2,
+        12
+      ]
+    },
+    "feeding": {
+      "preferredFoods": [
+        "红虫",
+        "血虫",
+        "专用颗粒"
+      ],
+      "feedingFrequency": "每日1-2次",
+      "amountPerFeed": "少量",
+      "recommendedFoods": [
+        {
+          "brand": "Hikari",
+          "type": "斗鱼专用",
+          "rating": 4.9
+        },
+        {
+          "brand": "Ocean Nutrition",
+          "type": "冻干血虫",
+          "rating": 4.7
+        }
+      ]
+    },
+    "behavior": {
+      "activityLevel": "medium",
+      "social": "aggressive",
+      "tankSize": "5L以上，单独饲养"
+    },
+    "commonDiseases": [
+      "水霉病",
+      "白点病",
+      "腹水"
+    ]
+  },
+  {
+    "id": "neon_tetra",
+    "name": "霓虹灯鱼",
+    "scientificName": "Paracheirodon innesi",
+    "image": "💎",
+    "description": "经典的小型热带观赏鱼，带有霓虹光泽",
+    "waterParams": {
+      "tempRange": [
+        20,
+        26
+      ],
+      "phRange": [
+        5.5,
+        7.5
+      ],
+      "hardnessRange": [
+        1,
+        10
+      ]
+    },
+    "feeding": {
+      "preferredFoods": [
+        "微颗粒",
+        "丰年虾幼体",
+        "薄片"
+      ],
+      "feedingFrequency": "每日2-3次",
+      "amountPerFeed": "少量",
+      "recommendedFoods": [
+        {
+          "brand": "Sera",
+          "type": "微颗粒饲料",
+          "rating": 4.7
+        },
+        {
+          "brand": "Hikari",
+          "type": "热带微颗粒",
+          "rating": 4.8
+        }
+      ]
+    },
+    "behavior": {
+      "activityLevel": "high",
+      "social": "peaceful",
+      "tankSize": "30L以上，群养"
+    },
+    "commonDiseases": [
+      "白点病",
+      "霓虹灯病"
+    ]
+  }
+]

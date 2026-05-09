@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1778311781088,
+    "timestamp": "2026-05-09T07:29:41.088Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778311784103,
+    "timestamp": "2026-05-09T07:29:44.103Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778311787113,
+    "timestamp": "2026-05-09T07:29:47.113Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778311790117,
+    "timestamp": "2026-05-09T07:29:50.117Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778311793118,
+    "timestamp": "2026-05-09T07:29:53.118Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311796119,
+    "timestamp": "2026-05-09T07:29:56.119Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778311799132,
+    "timestamp": "2026-05-09T07:29:59.132Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311802136,
+    "timestamp": "2026-05-09T07:30:02.136Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778311805139,
+    "timestamp": "2026-05-09T07:30:05.139Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311808148,
+    "timestamp": "2026-05-09T07:30:08.148Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311811153,
+    "timestamp": "2026-05-09T07:30:11.153Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311814164,
+    "timestamp": "2026-05-09T07:30:14.164Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311817223,
+    "timestamp": "2026-05-09T07:30:17.223Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778311820214,
+    "timestamp": "2026-05-09T07:30:20.214Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778311823365,
+    "timestamp": "2026-05-09T07:30:23.365Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778311826290,
+    "timestamp": "2026-05-09T07:30:26.290Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311829299,
+    "timestamp": "2026-05-09T07:30:29.299Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778311832303,
+    "timestamp": "2026-05-09T07:30:32.303Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778311835313,
+    "timestamp": "2026-05-09T07:30:35.313Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311838323,
+    "timestamp": "2026-05-09T07:30:38.323Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778311841322,
+    "timestamp": "2026-05-09T07:30:41.322Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778311844322,
+    "timestamp": "2026-05-09T07:30:44.322Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311847322,
+    "timestamp": "2026-05-09T07:30:47.322Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311850323,
+    "timestamp": "2026-05-09T07:30:50.323Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778311853340,
+    "timestamp": "2026-05-09T07:30:53.340Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778311856341,
+    "timestamp": "2026-05-09T07:30:56.341Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778311859355,
+    "timestamp": "2026-05-09T07:30:59.355Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778311862363,
+    "timestamp": "2026-05-09T07:31:02.363Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778311865367,
+    "timestamp": "2026-05-09T07:31:05.367Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778311868369,
+    "timestamp": "2026-05-09T07:31:08.369Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778311871402,
+    "timestamp": "2026-05-09T07:31:11.402Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311874390,
+    "timestamp": "2026-05-09T07:31:14.390Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778311877395,
+    "timestamp": "2026-05-09T07:31:17.395Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311880391,
+    "timestamp": "2026-05-09T07:31:20.391Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778311883408,
+    "timestamp": "2026-05-09T07:31:23.408Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778311886532,
+    "timestamp": "2026-05-09T07:31:26.532Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778311889492,
+    "timestamp": "2026-05-09T07:31:29.492Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778311892489,
+    "timestamp": "2026-05-09T07:31:32.489Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778311895500,
+    "timestamp": "2026-05-09T07:31:35.500Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778311898505,
+    "timestamp": "2026-05-09T07:31:38.505Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778311901508,
+    "timestamp": "2026-05-09T07:31:41.508Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778311904525,
+    "timestamp": "2026-05-09T07:31:44.525Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778311907525,
+    "timestamp": "2026-05-09T07:31:47.525Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311910541,
+    "timestamp": "2026-05-09T07:31:50.541Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311913553,
+    "timestamp": "2026-05-09T07:31:53.553Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778311916555,
+    "timestamp": "2026-05-09T07:31:56.555Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778311919557,
+    "timestamp": "2026-05-09T07:31:59.557Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778311922556,
+    "timestamp": "2026-05-09T07:32:02.556Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778311925556,
+    "timestamp": "2026-05-09T07:32:05.556Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311928558,
+    "timestamp": "2026-05-09T07:32:08.558Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778311931558,
+    "timestamp": "2026-05-09T07:32:11.558Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311934558,
+    "timestamp": "2026-05-09T07:32:14.558Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778311937571,
+    "timestamp": "2026-05-09T07:32:17.571Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778311940572,
+    "timestamp": "2026-05-09T07:32:20.572Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311943575,
+    "timestamp": "2026-05-09T07:32:23.575Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778311946583,
+    "timestamp": "2026-05-09T07:32:26.583Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778311949586,
+    "timestamp": "2026-05-09T07:32:29.586Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778311952590,
+    "timestamp": "2026-05-09T07:32:32.590Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778311955591,
+    "timestamp": "2026-05-09T07:32:35.591Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778311958591,
+    "timestamp": "2026-05-09T07:32:38.591Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778311961591,
+    "timestamp": "2026-05-09T07:32:41.591Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778311964603,
+    "timestamp": "2026-05-09T07:32:44.603Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778311967606,
+    "timestamp": "2026-05-09T07:32:47.606Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778311970607,
+    "timestamp": "2026-05-09T07:32:50.607Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778311973608,
+    "timestamp": "2026-05-09T07:32:53.608Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778311976615,
+    "timestamp": "2026-05-09T07:32:56.615Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778311979626,
+    "timestamp": "2026-05-09T07:32:59.626Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778311982636,
+    "timestamp": "2026-05-09T07:33:02.636Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778311985638,
+    "timestamp": "2026-05-09T07:33:05.638Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778311988652,
+    "timestamp": "2026-05-09T07:33:08.652Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778311991647,
+    "timestamp": "2026-05-09T07:33:11.647Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778311994666,
+    "timestamp": "2026-05-09T07:33:14.666Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778311997667,
+    "timestamp": "2026-05-09T07:33:17.667Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312000670,
+    "timestamp": "2026-05-09T07:33:20.670Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312003680,
+    "timestamp": "2026-05-09T07:33:23.680Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312006681,
+    "timestamp": "2026-05-09T07:33:26.681Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312009682,
+    "timestamp": "2026-05-09T07:33:29.682Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312012696,
+    "timestamp": "2026-05-09T07:33:32.696Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312015708,
+    "timestamp": "2026-05-09T07:33:35.708Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312018736,
+    "timestamp": "2026-05-09T07:33:38.736Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312021853,
+    "timestamp": "2026-05-09T07:33:41.853Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312024764,
+    "timestamp": "2026-05-09T07:33:44.764Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312027795,
+    "timestamp": "2026-05-09T07:33:47.795Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312030798,
+    "timestamp": "2026-05-09T07:33:50.798Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312033803,
+    "timestamp": "2026-05-09T07:33:53.803Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312036810,
+    "timestamp": "2026-05-09T07:33:56.810Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312039829,
+    "timestamp": "2026-05-09T07:33:59.829Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312043087,
+    "timestamp": "2026-05-09T07:34:03.087Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312045983,
+    "timestamp": "2026-05-09T07:34:05.983Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312049287,
+    "timestamp": "2026-05-09T07:34:09.287Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312052101,
+    "timestamp": "2026-05-09T07:34:12.101Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312055111,
+    "timestamp": "2026-05-09T07:34:15.111Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312058116,
+    "timestamp": "2026-05-09T07:34:18.116Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312061126,
+    "timestamp": "2026-05-09T07:34:21.126Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312064133,
+    "timestamp": "2026-05-09T07:34:24.133Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312067148,
+    "timestamp": "2026-05-09T07:34:27.148Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312070163,
+    "timestamp": "2026-05-09T07:34:30.163Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312073161,
+    "timestamp": "2026-05-09T07:34:33.161Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312076171,
+    "timestamp": "2026-05-09T07:34:36.171Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312079177,
+    "timestamp": "2026-05-09T07:34:39.177Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312082182,
+    "timestamp": "2026-05-09T07:34:42.182Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312085196,
+    "timestamp": "2026-05-09T07:34:45.196Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312088215,
+    "timestamp": "2026-05-09T07:34:48.215Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312091226,
+    "timestamp": "2026-05-09T07:34:51.226Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312094238,
+    "timestamp": "2026-05-09T07:34:54.238Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312097276,
+    "timestamp": "2026-05-09T07:34:57.276Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312100253,
+    "timestamp": "2026-05-09T07:35:00.253Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312103268,
+    "timestamp": "2026-05-09T07:35:03.268Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312106276,
+    "timestamp": "2026-05-09T07:35:06.276Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312109537,
+    "timestamp": "2026-05-09T07:35:09.537Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312112522,
+    "timestamp": "2026-05-09T07:35:12.522Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312115581,
+    "timestamp": "2026-05-09T07:35:15.581Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312118726,
+    "timestamp": "2026-05-09T07:35:18.726Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312121641,
+    "timestamp": "2026-05-09T07:35:21.641Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312124649,
+    "timestamp": "2026-05-09T07:35:24.649Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312127662,
+    "timestamp": "2026-05-09T07:35:27.662Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312130701,
+    "timestamp": "2026-05-09T07:35:30.701Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312133688,
+    "timestamp": "2026-05-09T07:35:33.688Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312136703,
+    "timestamp": "2026-05-09T07:35:36.703Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312139719,
+    "timestamp": "2026-05-09T07:35:39.719Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312142714,
+    "timestamp": "2026-05-09T07:35:42.714Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312145739,
+    "timestamp": "2026-05-09T07:35:45.739Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312148782,
+    "timestamp": "2026-05-09T07:35:48.782Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312151761,
+    "timestamp": "2026-05-09T07:35:51.761Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312154774,
+    "timestamp": "2026-05-09T07:35:54.774Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312157788,
+    "timestamp": "2026-05-09T07:35:57.788Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312160798,
+    "timestamp": "2026-05-09T07:36:00.798Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312163798,
+    "timestamp": "2026-05-09T07:36:03.798Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312166804,
+    "timestamp": "2026-05-09T07:36:06.804Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312169806,
+    "timestamp": "2026-05-09T07:36:09.806Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312172820,
+    "timestamp": "2026-05-09T07:36:12.820Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312175848,
+    "timestamp": "2026-05-09T07:36:15.848Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312178850,
+    "timestamp": "2026-05-09T07:36:18.850Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312181851,
+    "timestamp": "2026-05-09T07:36:21.851Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312184865,
+    "timestamp": "2026-05-09T07:36:24.865Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312187886,
+    "timestamp": "2026-05-09T07:36:27.886Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312190888,
+    "timestamp": "2026-05-09T07:36:30.888Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312193884,
+    "timestamp": "2026-05-09T07:36:33.884Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312196933,
+    "timestamp": "2026-05-09T07:36:36.933Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312199920,
+    "timestamp": "2026-05-09T07:36:39.920Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312202929,
+    "timestamp": "2026-05-09T07:36:42.929Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312205946,
+    "timestamp": "2026-05-09T07:36:45.946Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312208948,
+    "timestamp": "2026-05-09T07:36:48.948Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312212024,
+    "timestamp": "2026-05-09T07:36:52.024Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312214975,
+    "timestamp": "2026-05-09T07:36:54.975Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312217988,
+    "timestamp": "2026-05-09T07:36:57.988Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312221000,
+    "timestamp": "2026-05-09T07:37:01.000Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312223999,
+    "timestamp": "2026-05-09T07:37:03.999Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312227024,
+    "timestamp": "2026-05-09T07:37:07.024Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312230025,
+    "timestamp": "2026-05-09T07:37:10.025Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312233108,
+    "timestamp": "2026-05-09T07:37:13.108Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312236076,
+    "timestamp": "2026-05-09T07:37:16.076Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312239085,
+    "timestamp": "2026-05-09T07:37:19.085Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312242086,
+    "timestamp": "2026-05-09T07:37:22.086Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312245092,
+    "timestamp": "2026-05-09T07:37:25.092Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312248096,
+    "timestamp": "2026-05-09T07:37:28.096Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312251103,
+    "timestamp": "2026-05-09T07:37:31.103Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312254114,
+    "timestamp": "2026-05-09T07:37:34.114Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312257118,
+    "timestamp": "2026-05-09T07:37:37.118Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312260125,
+    "timestamp": "2026-05-09T07:37:40.125Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312263170,
+    "timestamp": "2026-05-09T07:37:43.170Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312266170,
+    "timestamp": "2026-05-09T07:37:46.170Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312269250,
+    "timestamp": "2026-05-09T07:37:49.250Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 91,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312272204,
+    "timestamp": "2026-05-09T07:37:52.204Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312275210,
+    "timestamp": "2026-05-09T07:37:55.210Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312278228,
+    "timestamp": "2026-05-09T07:37:58.228Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312281234,
+    "timestamp": "2026-05-09T07:38:01.234Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312284240,
+    "timestamp": "2026-05-09T07:38:04.240Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312287303,
+    "timestamp": "2026-05-09T07:38:07.303Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312290516,
+    "timestamp": "2026-05-09T07:38:10.516Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312293440,
+    "timestamp": "2026-05-09T07:38:13.440Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312296452,
+    "timestamp": "2026-05-09T07:38:16.452Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312299454,
+    "timestamp": "2026-05-09T07:38:19.454Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312302466,
+    "timestamp": "2026-05-09T07:38:22.466Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312305471,
+    "timestamp": "2026-05-09T07:38:25.471Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312308470,
+    "timestamp": "2026-05-09T07:38:28.470Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312311472,
+    "timestamp": "2026-05-09T07:38:31.472Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312314520,
+    "timestamp": "2026-05-09T07:38:34.520Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312317523,
+    "timestamp": "2026-05-09T07:38:37.523Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312320532,
+    "timestamp": "2026-05-09T07:38:40.532Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312323537,
+    "timestamp": "2026-05-09T07:38:43.537Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312326742,
+    "timestamp": "2026-05-09T07:38:46.742Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312329719,
+    "timestamp": "2026-05-09T07:38:49.719Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312332730,
+    "timestamp": "2026-05-09T07:38:52.730Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312335737,
+    "timestamp": "2026-05-09T07:38:55.737Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312338753,
+    "timestamp": "2026-05-09T07:38:58.753Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312341756,
+    "timestamp": "2026-05-09T07:39:01.756Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312344756,
+    "timestamp": "2026-05-09T07:39:04.756Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312347762,
+    "timestamp": "2026-05-09T07:39:07.762Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312350773,
+    "timestamp": "2026-05-09T07:39:10.773Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312353788,
+    "timestamp": "2026-05-09T07:39:13.788Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312356811,
+    "timestamp": "2026-05-09T07:39:16.811Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312359816,
+    "timestamp": "2026-05-09T07:39:19.816Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312362826,
+    "timestamp": "2026-05-09T07:39:22.826Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312365824,
+    "timestamp": "2026-05-09T07:39:25.824Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312368840,
+    "timestamp": "2026-05-09T07:39:28.840Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312371855,
+    "timestamp": "2026-05-09T07:39:31.855Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312374861,
+    "timestamp": "2026-05-09T07:39:34.861Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312377864,
+    "timestamp": "2026-05-09T07:39:37.864Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312380864,
+    "timestamp": "2026-05-09T07:39:40.864Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312383870,
+    "timestamp": "2026-05-09T07:39:43.870Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312386888,
+    "timestamp": "2026-05-09T07:39:46.888Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312389901,
+    "timestamp": "2026-05-09T07:39:49.901Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312392913,
+    "timestamp": "2026-05-09T07:39:52.913Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312395923,
+    "timestamp": "2026-05-09T07:39:55.923Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312398932,
+    "timestamp": "2026-05-09T07:39:58.932Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312401946,
+    "timestamp": "2026-05-09T07:40:01.946Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312404945,
+    "timestamp": "2026-05-09T07:40:04.945Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312407946,
+    "timestamp": "2026-05-09T07:40:07.946Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312410948,
+    "timestamp": "2026-05-09T07:40:10.948Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312413949,
+    "timestamp": "2026-05-09T07:40:13.949Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312416957,
+    "timestamp": "2026-05-09T07:40:16.957Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312419965,
+    "timestamp": "2026-05-09T07:40:19.965Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312422973,
+    "timestamp": "2026-05-09T07:40:22.973Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312425979,
+    "timestamp": "2026-05-09T07:40:25.979Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312428978,
+    "timestamp": "2026-05-09T07:40:28.978Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312431988,
+    "timestamp": "2026-05-09T07:40:31.988Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312435005,
+    "timestamp": "2026-05-09T07:40:35.005Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312438008,
+    "timestamp": "2026-05-09T07:40:38.008Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312441015,
+    "timestamp": "2026-05-09T07:40:41.015Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312444028,
+    "timestamp": "2026-05-09T07:40:44.028Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312447034,
+    "timestamp": "2026-05-09T07:40:47.034Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312450045,
+    "timestamp": "2026-05-09T07:40:50.045Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312453063,
+    "timestamp": "2026-05-09T07:40:53.063Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312456255,
+    "timestamp": "2026-05-09T07:40:56.255Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312459208,
+    "timestamp": "2026-05-09T07:40:59.208Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312462223,
+    "timestamp": "2026-05-09T07:41:02.223Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312465231,
+    "timestamp": "2026-05-09T07:41:05.231Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312468228,
+    "timestamp": "2026-05-09T07:41:08.228Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312471241,
+    "timestamp": "2026-05-09T07:41:11.241Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312474254,
+    "timestamp": "2026-05-09T07:41:14.254Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312477267,
+    "timestamp": "2026-05-09T07:41:17.267Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312480274,
+    "timestamp": "2026-05-09T07:41:20.274Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312483280,
+    "timestamp": "2026-05-09T07:41:23.280Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312486291,
+    "timestamp": "2026-05-09T07:41:26.291Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312489300,
+    "timestamp": "2026-05-09T07:41:29.300Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312492312,
+    "timestamp": "2026-05-09T07:41:32.312Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312495312,
+    "timestamp": "2026-05-09T07:41:35.312Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312498326,
+    "timestamp": "2026-05-09T07:41:38.326Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312501339,
+    "timestamp": "2026-05-09T07:41:41.339Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312504339,
+    "timestamp": "2026-05-09T07:41:44.339Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312507345,
+    "timestamp": "2026-05-09T07:41:47.345Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312510367,
+    "timestamp": "2026-05-09T07:41:50.367Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312513499,
+    "timestamp": "2026-05-09T07:41:53.499Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312516483,
+    "timestamp": "2026-05-09T07:41:56.483Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312519490,
+    "timestamp": "2026-05-09T07:41:59.490Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312522496,
+    "timestamp": "2026-05-09T07:42:02.496Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312525511,
+    "timestamp": "2026-05-09T07:42:05.511Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312528511,
+    "timestamp": "2026-05-09T07:42:08.511Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312531527,
+    "timestamp": "2026-05-09T07:42:11.527Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312534532,
+    "timestamp": "2026-05-09T07:42:14.532Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312537543,
+    "timestamp": "2026-05-09T07:42:17.543Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312540548,
+    "timestamp": "2026-05-09T07:42:20.548Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312543554,
+    "timestamp": "2026-05-09T07:42:23.554Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312546563,
+    "timestamp": "2026-05-09T07:42:26.563Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312549562,
+    "timestamp": "2026-05-09T07:42:29.562Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312552574,
+    "timestamp": "2026-05-09T07:42:32.574Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312555577,
+    "timestamp": "2026-05-09T07:42:35.577Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312558577,
+    "timestamp": "2026-05-09T07:42:38.577Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312561588,
+    "timestamp": "2026-05-09T07:42:41.588Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312564603,
+    "timestamp": "2026-05-09T07:42:44.603Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312567616,
+    "timestamp": "2026-05-09T07:42:47.616Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312570629,
+    "timestamp": "2026-05-09T07:42:50.629Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312573641,
+    "timestamp": "2026-05-09T07:42:53.641Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312576646,
+    "timestamp": "2026-05-09T07:42:56.646Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312579650,
+    "timestamp": "2026-05-09T07:42:59.650Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312582661,
+    "timestamp": "2026-05-09T07:43:02.661Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312585662,
+    "timestamp": "2026-05-09T07:43:05.662Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312588674,
+    "timestamp": "2026-05-09T07:43:08.674Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312591682,
+    "timestamp": "2026-05-09T07:43:11.682Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312594684,
+    "timestamp": "2026-05-09T07:43:14.684Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312597695,
+    "timestamp": "2026-05-09T07:43:17.695Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312600714,
+    "timestamp": "2026-05-09T07:43:20.714Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312603722,
+    "timestamp": "2026-05-09T07:43:23.722Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312606727,
+    "timestamp": "2026-05-09T07:43:26.727Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312609738,
+    "timestamp": "2026-05-09T07:43:29.738Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312612749,
+    "timestamp": "2026-05-09T07:43:32.749Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312615755,
+    "timestamp": "2026-05-09T07:43:35.755Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312618758,
+    "timestamp": "2026-05-09T07:43:38.758Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312621761,
+    "timestamp": "2026-05-09T07:43:41.761Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312624776,
+    "timestamp": "2026-05-09T07:43:44.776Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312627780,
+    "timestamp": "2026-05-09T07:43:47.780Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312630779,
+    "timestamp": "2026-05-09T07:43:50.779Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312633782,
+    "timestamp": "2026-05-09T07:43:53.782Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312636781,
+    "timestamp": "2026-05-09T07:43:56.781Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312639787,
+    "timestamp": "2026-05-09T07:43:59.787Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312642790,
+    "timestamp": "2026-05-09T07:44:02.790Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312645800,
+    "timestamp": "2026-05-09T07:44:05.800Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312648799,
+    "timestamp": "2026-05-09T07:44:08.799Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312651811,
+    "timestamp": "2026-05-09T07:44:11.811Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312654811,
+    "timestamp": "2026-05-09T07:44:14.811Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312657824,
+    "timestamp": "2026-05-09T07:44:17.824Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312660830,
+    "timestamp": "2026-05-09T07:44:20.830Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312663836,
+    "timestamp": "2026-05-09T07:44:23.836Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312666847,
+    "timestamp": "2026-05-09T07:44:26.847Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312669847,
+    "timestamp": "2026-05-09T07:44:29.847Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312672852,
+    "timestamp": "2026-05-09T07:44:32.852Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312675856,
+    "timestamp": "2026-05-09T07:44:35.856Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312678867,
+    "timestamp": "2026-05-09T07:44:38.867Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312681876,
+    "timestamp": "2026-05-09T07:44:41.876Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312684880,
+    "timestamp": "2026-05-09T07:44:44.880Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312687884,
+    "timestamp": "2026-05-09T07:44:47.884Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312690888,
+    "timestamp": "2026-05-09T07:44:50.888Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312693894,
+    "timestamp": "2026-05-09T07:44:53.894Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312696906,
+    "timestamp": "2026-05-09T07:44:56.906Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312699908,
+    "timestamp": "2026-05-09T07:44:59.908Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312702919,
+    "timestamp": "2026-05-09T07:45:02.919Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312705922,
+    "timestamp": "2026-05-09T07:45:05.922Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312708937,
+    "timestamp": "2026-05-09T07:45:08.937Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312711941,
+    "timestamp": "2026-05-09T07:45:11.941Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312714955,
+    "timestamp": "2026-05-09T07:45:14.955Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312717969,
+    "timestamp": "2026-05-09T07:45:17.969Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312720970,
+    "timestamp": "2026-05-09T07:45:20.970Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312723974,
+    "timestamp": "2026-05-09T07:45:23.974Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312726982,
+    "timestamp": "2026-05-09T07:45:26.982Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312729998,
+    "timestamp": "2026-05-09T07:45:29.998Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312732994,
+    "timestamp": "2026-05-09T07:45:32.994Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312736004,
+    "timestamp": "2026-05-09T07:45:36.004Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312739009,
+    "timestamp": "2026-05-09T07:45:39.009Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312742018,
+    "timestamp": "2026-05-09T07:45:42.018Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312745036,
+    "timestamp": "2026-05-09T07:45:45.036Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312748034,
+    "timestamp": "2026-05-09T07:45:48.034Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312751047,
+    "timestamp": "2026-05-09T07:45:51.047Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312754047,
+    "timestamp": "2026-05-09T07:45:54.047Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312757068,
+    "timestamp": "2026-05-09T07:45:57.068Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312760076,
+    "timestamp": "2026-05-09T07:46:00.076Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312763091,
+    "timestamp": "2026-05-09T07:46:03.091Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312766099,
+    "timestamp": "2026-05-09T07:46:06.099Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312769098,
+    "timestamp": "2026-05-09T07:46:09.098Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312772114,
+    "timestamp": "2026-05-09T07:46:12.114Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312775139,
+    "timestamp": "2026-05-09T07:46:15.139Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312778133,
+    "timestamp": "2026-05-09T07:46:18.133Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312781142,
+    "timestamp": "2026-05-09T07:46:21.142Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312784240,
+    "timestamp": "2026-05-09T07:46:24.240Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312787171,
+    "timestamp": "2026-05-09T07:46:27.171Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312790176,
+    "timestamp": "2026-05-09T07:46:30.176Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312793190,
+    "timestamp": "2026-05-09T07:46:33.190Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312796208,
+    "timestamp": "2026-05-09T07:46:36.208Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312799208,
+    "timestamp": "2026-05-09T07:46:39.208Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312802216,
+    "timestamp": "2026-05-09T07:46:42.216Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312805219,
+    "timestamp": "2026-05-09T07:46:45.219Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778312808234,
+    "timestamp": "2026-05-09T07:46:48.234Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312811230,
+    "timestamp": "2026-05-09T07:46:51.230Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 91,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312814241,
+    "timestamp": "2026-05-09T07:46:54.241Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312817251,
+    "timestamp": "2026-05-09T07:46:57.251Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312820256,
+    "timestamp": "2026-05-09T07:47:00.256Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312823268,
+    "timestamp": "2026-05-09T07:47:03.268Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312826283,
+    "timestamp": "2026-05-09T07:47:06.283Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312829285,
+    "timestamp": "2026-05-09T07:47:09.285Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312832301,
+    "timestamp": "2026-05-09T07:47:12.301Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312835294,
+    "timestamp": "2026-05-09T07:47:15.294Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312838305,
+    "timestamp": "2026-05-09T07:47:18.305Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312841320,
+    "timestamp": "2026-05-09T07:47:21.320Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312844328,
+    "timestamp": "2026-05-09T07:47:24.328Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312847423,
+    "timestamp": "2026-05-09T07:47:27.423Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312850390,
+    "timestamp": "2026-05-09T07:47:30.390Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312853403,
+    "timestamp": "2026-05-09T07:47:33.403Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312856414,
+    "timestamp": "2026-05-09T07:47:36.414Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312859416,
+    "timestamp": "2026-05-09T07:47:39.416Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312862416,
+    "timestamp": "2026-05-09T07:47:42.416Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312865428,
+    "timestamp": "2026-05-09T07:47:45.428Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312868438,
+    "timestamp": "2026-05-09T07:47:48.438Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312871440,
+    "timestamp": "2026-05-09T07:47:51.440Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312874455,
+    "timestamp": "2026-05-09T07:47:54.455Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312877471,
+    "timestamp": "2026-05-09T07:47:57.471Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312880490,
+    "timestamp": "2026-05-09T07:48:00.490Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312883487,
+    "timestamp": "2026-05-09T07:48:03.487Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778312886506,
+    "timestamp": "2026-05-09T07:48:06.506Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778312889506,
+    "timestamp": "2026-05-09T07:48:09.506Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312892522,
+    "timestamp": "2026-05-09T07:48:12.522Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312895536,
+    "timestamp": "2026-05-09T07:48:15.536Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 8,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778312898537,
+    "timestamp": "2026-05-09T07:48:18.537Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312901556,
+    "timestamp": "2026-05-09T07:48:21.556Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312904567,
+    "timestamp": "2026-05-09T07:48:24.567Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312907573,
+    "timestamp": "2026-05-09T07:48:27.573Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312910589,
+    "timestamp": "2026-05-09T07:48:30.589Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778312913614,
+    "timestamp": "2026-05-09T07:48:33.614Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778312916620,
+    "timestamp": "2026-05-09T07:48:36.620Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312919639,
+    "timestamp": "2026-05-09T07:48:39.639Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312922677,
+    "timestamp": "2026-05-09T07:48:42.677Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778312925690,
+    "timestamp": "2026-05-09T07:48:45.690Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312928703,
+    "timestamp": "2026-05-09T07:48:48.703Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312931708,
+    "timestamp": "2026-05-09T07:48:51.708Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312934709,
+    "timestamp": "2026-05-09T07:48:54.709Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312937724,
+    "timestamp": "2026-05-09T07:48:57.724Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312940730,
+    "timestamp": "2026-05-09T07:49:00.730Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312943736,
+    "timestamp": "2026-05-09T07:49:03.736Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778312946739,
+    "timestamp": "2026-05-09T07:49:06.739Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778312949740,
+    "timestamp": "2026-05-09T07:49:09.740Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778312952758,
+    "timestamp": "2026-05-09T07:49:12.758Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778312955772,
+    "timestamp": "2026-05-09T07:49:15.772Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778312958780,
+    "timestamp": "2026-05-09T07:49:18.780Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778312961786,
+    "timestamp": "2026-05-09T07:49:21.786Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312964789,
+    "timestamp": "2026-05-09T07:49:24.789Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312967804,
+    "timestamp": "2026-05-09T07:49:27.804Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312970804,
+    "timestamp": "2026-05-09T07:49:30.804Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778312973804,
+    "timestamp": "2026-05-09T07:49:33.804Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312976817,
+    "timestamp": "2026-05-09T07:49:36.817Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778312979820,
+    "timestamp": "2026-05-09T07:49:39.820Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778312982834,
+    "timestamp": "2026-05-09T07:49:42.834Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778312985844,
+    "timestamp": "2026-05-09T07:49:45.844Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778312988851,
+    "timestamp": "2026-05-09T07:49:48.851Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778312991852,
+    "timestamp": "2026-05-09T07:49:51.852Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778312994854,
+    "timestamp": "2026-05-09T07:49:54.854Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778312997872,
+    "timestamp": "2026-05-09T07:49:57.872Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313000889,
+    "timestamp": "2026-05-09T07:50:00.889Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313003903,
+    "timestamp": "2026-05-09T07:50:03.903Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313006906,
+    "timestamp": "2026-05-09T07:50:06.906Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313009917,
+    "timestamp": "2026-05-09T07:50:09.917Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313012923,
+    "timestamp": "2026-05-09T07:50:12.923Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313015922,
+    "timestamp": "2026-05-09T07:50:15.922Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313018938,
+    "timestamp": "2026-05-09T07:50:18.938Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313021938,
+    "timestamp": "2026-05-09T07:50:21.938Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313024952,
+    "timestamp": "2026-05-09T07:50:24.952Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313027953,
+    "timestamp": "2026-05-09T07:50:27.953Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313030952,
+    "timestamp": "2026-05-09T07:50:30.952Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313033953,
+    "timestamp": "2026-05-09T07:50:33.953Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313036956,
+    "timestamp": "2026-05-09T07:50:36.956Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313039959,
+    "timestamp": "2026-05-09T07:50:39.959Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313042971,
+    "timestamp": "2026-05-09T07:50:42.971Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313045979,
+    "timestamp": "2026-05-09T07:50:45.979Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313048988,
+    "timestamp": "2026-05-09T07:50:48.988Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313051988,
+    "timestamp": "2026-05-09T07:50:51.988Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313054990,
+    "timestamp": "2026-05-09T07:50:54.990Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313058005,
+    "timestamp": "2026-05-09T07:50:58.005Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313061005,
+    "timestamp": "2026-05-09T07:51:01.005Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313064006,
+    "timestamp": "2026-05-09T07:51:04.006Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313067021,
+    "timestamp": "2026-05-09T07:51:07.021Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313070025,
+    "timestamp": "2026-05-09T07:51:10.025Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313073032,
+    "timestamp": "2026-05-09T07:51:13.032Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313076039,
+    "timestamp": "2026-05-09T07:51:16.039Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313079040,
+    "timestamp": "2026-05-09T07:51:19.040Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313082042,
+    "timestamp": "2026-05-09T07:51:22.042Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313085042,
+    "timestamp": "2026-05-09T07:51:25.042Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313088048,
+    "timestamp": "2026-05-09T07:51:28.048Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313091056,
+    "timestamp": "2026-05-09T07:51:31.056Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313094064,
+    "timestamp": "2026-05-09T07:51:34.064Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313097070,
+    "timestamp": "2026-05-09T07:51:37.070Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313100084,
+    "timestamp": "2026-05-09T07:51:40.084Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313103122,
+    "timestamp": "2026-05-09T07:51:43.122Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313106118,
+    "timestamp": "2026-05-09T07:51:46.118Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313109130,
+    "timestamp": "2026-05-09T07:51:49.130Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313112131,
+    "timestamp": "2026-05-09T07:51:52.131Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313115131,
+    "timestamp": "2026-05-09T07:51:55.131Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313118146,
+    "timestamp": "2026-05-09T07:51:58.146Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313121147,
+    "timestamp": "2026-05-09T07:52:01.147Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313124154,
+    "timestamp": "2026-05-09T07:52:04.154Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313127174,
+    "timestamp": "2026-05-09T07:52:07.174Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313130178,
+    "timestamp": "2026-05-09T07:52:10.178Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313133179,
+    "timestamp": "2026-05-09T07:52:13.179Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313136186,
+    "timestamp": "2026-05-09T07:52:16.186Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313139284,
+    "timestamp": "2026-05-09T07:52:19.284Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313142268,
+    "timestamp": "2026-05-09T07:52:22.268Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313145242,
+    "timestamp": "2026-05-09T07:52:25.242Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313148260,
+    "timestamp": "2026-05-09T07:52:28.260Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313151258,
+    "timestamp": "2026-05-09T07:52:31.258Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313154274,
+    "timestamp": "2026-05-09T07:52:34.274Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313157276,
+    "timestamp": "2026-05-09T07:52:37.276Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313160275,
+    "timestamp": "2026-05-09T07:52:40.275Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313163275,
+    "timestamp": "2026-05-09T07:52:43.275Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313166290,
+    "timestamp": "2026-05-09T07:52:46.290Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313169292,
+    "timestamp": "2026-05-09T07:52:49.292Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313172306,
+    "timestamp": "2026-05-09T07:52:52.306Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313175309,
+    "timestamp": "2026-05-09T07:52:55.309Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313178311,
+    "timestamp": "2026-05-09T07:52:58.311Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313181316,
+    "timestamp": "2026-05-09T07:53:01.316Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313184325,
+    "timestamp": "2026-05-09T07:53:04.325Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313187327,
+    "timestamp": "2026-05-09T07:53:07.327Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313190332,
+    "timestamp": "2026-05-09T07:53:10.332Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313193335,
+    "timestamp": "2026-05-09T07:53:13.335Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313196342,
+    "timestamp": "2026-05-09T07:53:16.342Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313199356,
+    "timestamp": "2026-05-09T07:53:19.356Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313202359,
+    "timestamp": "2026-05-09T07:53:22.359Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313205362,
+    "timestamp": "2026-05-09T07:53:25.362Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313208417,
+    "timestamp": "2026-05-09T07:53:28.417Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313211391,
+    "timestamp": "2026-05-09T07:53:31.391Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313214404,
+    "timestamp": "2026-05-09T07:53:34.404Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313217409,
+    "timestamp": "2026-05-09T07:53:37.409Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313220412,
+    "timestamp": "2026-05-09T07:53:40.412Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313223503,
+    "timestamp": "2026-05-09T07:53:43.503Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313226494,
+    "timestamp": "2026-05-09T07:53:46.494Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313229501,
+    "timestamp": "2026-05-09T07:53:49.501Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313232512,
+    "timestamp": "2026-05-09T07:53:52.512Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313235885,
+    "timestamp": "2026-05-09T07:53:55.885Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313238713,
+    "timestamp": "2026-05-09T07:53:58.713Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313241731,
+    "timestamp": "2026-05-09T07:54:01.731Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313244729,
+    "timestamp": "2026-05-09T07:54:04.729Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313247747,
+    "timestamp": "2026-05-09T07:54:07.747Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313250760,
+    "timestamp": "2026-05-09T07:54:10.760Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 91,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313253762,
+    "timestamp": "2026-05-09T07:54:13.762Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313256775,
+    "timestamp": "2026-05-09T07:54:16.775Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313259779,
+    "timestamp": "2026-05-09T07:54:19.779Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313262804,
+    "timestamp": "2026-05-09T07:54:22.804Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313265797,
+    "timestamp": "2026-05-09T07:54:25.797Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313268815,
+    "timestamp": "2026-05-09T07:54:28.815Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313271813,
+    "timestamp": "2026-05-09T07:54:31.813Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313274815,
+    "timestamp": "2026-05-09T07:54:34.815Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313277833,
+    "timestamp": "2026-05-09T07:54:37.833Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313280838,
+    "timestamp": "2026-05-09T07:54:40.838Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313283853,
+    "timestamp": "2026-05-09T07:54:43.853Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313286854,
+    "timestamp": "2026-05-09T07:54:46.854Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313289866,
+    "timestamp": "2026-05-09T07:54:49.866Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 46,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313292878,
+    "timestamp": "2026-05-09T07:54:52.878Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313295881,
+    "timestamp": "2026-05-09T07:54:55.881Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313298932,
+    "timestamp": "2026-05-09T07:54:58.932Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313301932,
+    "timestamp": "2026-05-09T07:55:01.932Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313304936,
+    "timestamp": "2026-05-09T07:55:04.936Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313307990,
+    "timestamp": "2026-05-09T07:55:07.990Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313310973,
+    "timestamp": "2026-05-09T07:55:10.973Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313314055,
+    "timestamp": "2026-05-09T07:55:14.055Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313317041,
+    "timestamp": "2026-05-09T07:55:17.041Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313320107,
+    "timestamp": "2026-05-09T07:55:20.107Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313323857,
+    "timestamp": "2026-05-09T07:55:23.857Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313326701,
+    "timestamp": "2026-05-09T07:55:26.701Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313329681,
+    "timestamp": "2026-05-09T07:55:29.681Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313332692,
+    "timestamp": "2026-05-09T07:55:32.692Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313335752,
+    "timestamp": "2026-05-09T07:55:35.752Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313338723,
+    "timestamp": "2026-05-09T07:55:38.723Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313341713,
+    "timestamp": "2026-05-09T07:55:41.713Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313344722,
+    "timestamp": "2026-05-09T07:55:44.722Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313347730,
+    "timestamp": "2026-05-09T07:55:47.730Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313350741,
+    "timestamp": "2026-05-09T07:55:50.741Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313353744,
+    "timestamp": "2026-05-09T07:55:53.744Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313356815,
+    "timestamp": "2026-05-09T07:55:56.815Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313359781,
+    "timestamp": "2026-05-09T07:55:59.781Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313362757,
+    "timestamp": "2026-05-09T07:56:02.757Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313365769,
+    "timestamp": "2026-05-09T07:56:05.769Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313368778,
+    "timestamp": "2026-05-09T07:56:08.778Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 47,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313371785,
+    "timestamp": "2026-05-09T07:56:11.785Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313374786,
+    "timestamp": "2026-05-09T07:56:14.786Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313377795,
+    "timestamp": "2026-05-09T07:56:17.795Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313380802,
+    "timestamp": "2026-05-09T07:56:20.802Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313383816,
+    "timestamp": "2026-05-09T07:56:23.816Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313386817,
+    "timestamp": "2026-05-09T07:56:26.817Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313389830,
+    "timestamp": "2026-05-09T07:56:29.830Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313392834,
+    "timestamp": "2026-05-09T07:56:32.834Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313395834,
+    "timestamp": "2026-05-09T07:56:35.834Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313398846,
+    "timestamp": "2026-05-09T07:56:38.846Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313401853,
+    "timestamp": "2026-05-09T07:56:41.853Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313404851,
+    "timestamp": "2026-05-09T07:56:44.851Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313407852,
+    "timestamp": "2026-05-09T07:56:47.852Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313411033,
+    "timestamp": "2026-05-09T07:56:51.033Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313414103,
+    "timestamp": "2026-05-09T07:56:54.103Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313416961,
+    "timestamp": "2026-05-09T07:56:56.961Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313420240,
+    "timestamp": "2026-05-09T07:57:00.240Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313424267,
+    "timestamp": "2026-05-09T07:57:04.267Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313425906,
+    "timestamp": "2026-05-09T07:57:05.906Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313428994,
+    "timestamp": "2026-05-09T07:57:08.994Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313432135,
+    "timestamp": "2026-05-09T07:57:12.135Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313435145,
+    "timestamp": "2026-05-09T07:57:15.145Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313438102,
+    "timestamp": "2026-05-09T07:57:18.102Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313441158,
+    "timestamp": "2026-05-09T07:57:21.158Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313444173,
+    "timestamp": "2026-05-09T07:57:24.173Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313447158,
+    "timestamp": "2026-05-09T07:57:27.158Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313450221,
+    "timestamp": "2026-05-09T07:57:30.221Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313453221,
+    "timestamp": "2026-05-09T07:57:33.221Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313456274,
+    "timestamp": "2026-05-09T07:57:36.274Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313459305,
+    "timestamp": "2026-05-09T07:57:39.305Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313462499,
+    "timestamp": "2026-05-09T07:57:42.499Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313465492,
+    "timestamp": "2026-05-09T07:57:45.492Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313468491,
+    "timestamp": "2026-05-09T07:57:48.491Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313471409,
+    "timestamp": "2026-05-09T07:57:51.409Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313474440,
+    "timestamp": "2026-05-09T07:57:54.440Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313477446,
+    "timestamp": "2026-05-09T07:57:57.446Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313480445,
+    "timestamp": "2026-05-09T07:58:00.445Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313483456,
+    "timestamp": "2026-05-09T07:58:03.456Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313486474,
+    "timestamp": "2026-05-09T07:58:06.475Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313489460,
+    "timestamp": "2026-05-09T07:58:09.460Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313492462,
+    "timestamp": "2026-05-09T07:58:12.462Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313495474,
+    "timestamp": "2026-05-09T07:58:15.474Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313498659,
+    "timestamp": "2026-05-09T07:58:18.659Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313501552,
+    "timestamp": "2026-05-09T07:58:21.552Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313504555,
+    "timestamp": "2026-05-09T07:58:24.555Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313507555,
+    "timestamp": "2026-05-09T07:58:27.555Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313510561,
+    "timestamp": "2026-05-09T07:58:30.561Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313513570,
+    "timestamp": "2026-05-09T07:58:33.570Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313516583,
+    "timestamp": "2026-05-09T07:58:36.583Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313519586,
+    "timestamp": "2026-05-09T07:58:39.586Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313522585,
+    "timestamp": "2026-05-09T07:58:42.585Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313525603,
+    "timestamp": "2026-05-09T07:58:45.603Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313528617,
+    "timestamp": "2026-05-09T07:58:48.617Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313531626,
+    "timestamp": "2026-05-09T07:58:51.626Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313534625,
+    "timestamp": "2026-05-09T07:58:54.625Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313537637,
+    "timestamp": "2026-05-09T07:58:57.637Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313540644,
+    "timestamp": "2026-05-09T07:59:00.644Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313543645,
+    "timestamp": "2026-05-09T07:59:03.645Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313546658,
+    "timestamp": "2026-05-09T07:59:06.658Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313549679,
+    "timestamp": "2026-05-09T07:59:09.679Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313552712,
+    "timestamp": "2026-05-09T07:59:12.712Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313555692,
+    "timestamp": "2026-05-09T07:59:15.692Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313558707,
+    "timestamp": "2026-05-09T07:59:18.707Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313561713,
+    "timestamp": "2026-05-09T07:59:21.713Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313564723,
+    "timestamp": "2026-05-09T07:59:24.723Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313567738,
+    "timestamp": "2026-05-09T07:59:27.738Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313570738,
+    "timestamp": "2026-05-09T07:59:30.738Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313573753,
+    "timestamp": "2026-05-09T07:59:33.753Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313576762,
+    "timestamp": "2026-05-09T07:59:36.762Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313579767,
+    "timestamp": "2026-05-09T07:59:39.767Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313582771,
+    "timestamp": "2026-05-09T07:59:42.771Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313585795,
+    "timestamp": "2026-05-09T07:59:45.795Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313588792,
+    "timestamp": "2026-05-09T07:59:48.792Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313591792,
+    "timestamp": "2026-05-09T07:59:51.792Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313594807,
+    "timestamp": "2026-05-09T07:59:54.808Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313597878,
+    "timestamp": "2026-05-09T07:59:57.878Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313600849,
+    "timestamp": "2026-05-09T08:00:00.849Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313603863,
+    "timestamp": "2026-05-09T08:00:03.863Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313606880,
+    "timestamp": "2026-05-09T08:00:06.881Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313609887,
+    "timestamp": "2026-05-09T08:00:09.887Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313612900,
+    "timestamp": "2026-05-09T08:00:12.900Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313615899,
+    "timestamp": "2026-05-09T08:00:15.899Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313618907,
+    "timestamp": "2026-05-09T08:00:18.907Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313621913,
+    "timestamp": "2026-05-09T08:00:21.913Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313624920,
+    "timestamp": "2026-05-09T08:00:24.920Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313627950,
+    "timestamp": "2026-05-09T08:00:27.950Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313630945,
+    "timestamp": "2026-05-09T08:00:30.945Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313633955,
+    "timestamp": "2026-05-09T08:00:33.955Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313637066,
+    "timestamp": "2026-05-09T08:00:37.066Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313640028,
+    "timestamp": "2026-05-09T08:00:40.028Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313643046,
+    "timestamp": "2026-05-09T08:00:43.046Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313646043,
+    "timestamp": "2026-05-09T08:00:46.043Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313649046,
+    "timestamp": "2026-05-09T08:00:49.046Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313652060,
+    "timestamp": "2026-05-09T08:00:52.060Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313655066,
+    "timestamp": "2026-05-09T08:00:55.066Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313658075,
+    "timestamp": "2026-05-09T08:00:58.075Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313661093,
+    "timestamp": "2026-05-09T08:01:01.093Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313664101,
+    "timestamp": "2026-05-09T08:01:04.101Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313667108,
+    "timestamp": "2026-05-09T08:01:07.108Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313670165,
+    "timestamp": "2026-05-09T08:01:10.165Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313673158,
+    "timestamp": "2026-05-09T08:01:13.158Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313676147,
+    "timestamp": "2026-05-09T08:01:16.147Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313679237,
+    "timestamp": "2026-05-09T08:01:19.237Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313682445,
+    "timestamp": "2026-05-09T08:01:22.445Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313685299,
+    "timestamp": "2026-05-09T08:01:25.299Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313688300,
+    "timestamp": "2026-05-09T08:01:28.300Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313691308,
+    "timestamp": "2026-05-09T08:01:31.308Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313694315,
+    "timestamp": "2026-05-09T08:01:34.315Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313697327,
+    "timestamp": "2026-05-09T08:01:37.327Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313700341,
+    "timestamp": "2026-05-09T08:01:40.341Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313703344,
+    "timestamp": "2026-05-09T08:01:43.344Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313706351,
+    "timestamp": "2026-05-09T08:01:46.351Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313709377,
+    "timestamp": "2026-05-09T08:01:49.377Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313712421,
+    "timestamp": "2026-05-09T08:01:52.424Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313715409,
+    "timestamp": "2026-05-09T08:01:55.409Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313718414,
+    "timestamp": "2026-05-09T08:01:58.414Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313721417,
+    "timestamp": "2026-05-09T08:02:01.417Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313724416,
+    "timestamp": "2026-05-09T08:02:04.416Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313727426,
+    "timestamp": "2026-05-09T08:02:07.426Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313730429,
+    "timestamp": "2026-05-09T08:02:10.429Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313733436,
+    "timestamp": "2026-05-09T08:02:13.436Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313736435,
+    "timestamp": "2026-05-09T08:02:16.435Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313739446,
+    "timestamp": "2026-05-09T08:02:19.446Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313742454,
+    "timestamp": "2026-05-09T08:02:22.454Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313745460,
+    "timestamp": "2026-05-09T08:02:25.460Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313748517,
+    "timestamp": "2026-05-09T08:02:28.517Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313751496,
+    "timestamp": "2026-05-09T08:02:31.496Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313754511,
+    "timestamp": "2026-05-09T08:02:34.511Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313757521,
+    "timestamp": "2026-05-09T08:02:37.521Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313760534,
+    "timestamp": "2026-05-09T08:02:40.534Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313763575,
+    "timestamp": "2026-05-09T08:02:43.575Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313766571,
+    "timestamp": "2026-05-09T08:02:46.571Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313769694,
+    "timestamp": "2026-05-09T08:02:49.694Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313773423,
+    "timestamp": "2026-05-09T08:02:53.423Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313776200,
+    "timestamp": "2026-05-09T08:02:56.200Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313779130,
+    "timestamp": "2026-05-09T08:02:59.130Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313782130,
+    "timestamp": "2026-05-09T08:03:02.130Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313785130,
+    "timestamp": "2026-05-09T08:03:05.130Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313788146,
+    "timestamp": "2026-05-09T08:03:08.146Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313791151,
+    "timestamp": "2026-05-09T08:03:11.151Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313794158,
+    "timestamp": "2026-05-09T08:03:14.158Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313797163,
+    "timestamp": "2026-05-09T08:03:17.163Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313800176,
+    "timestamp": "2026-05-09T08:03:20.176Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313803236,
+    "timestamp": "2026-05-09T08:03:23.236Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313806233,
+    "timestamp": "2026-05-09T08:03:26.233Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313809229,
+    "timestamp": "2026-05-09T08:03:29.229Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313812230,
+    "timestamp": "2026-05-09T08:03:32.230Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313815243,
+    "timestamp": "2026-05-09T08:03:35.243Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313818248,
+    "timestamp": "2026-05-09T08:03:38.248Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313821259,
+    "timestamp": "2026-05-09T08:03:41.259Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313824265,
+    "timestamp": "2026-05-09T08:03:44.265Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313827265,
+    "timestamp": "2026-05-09T08:03:47.265Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313830281,
+    "timestamp": "2026-05-09T08:03:50.281Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313833367,
+    "timestamp": "2026-05-09T08:03:53.367Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313836376,
+    "timestamp": "2026-05-09T08:03:56.376Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313839375,
+    "timestamp": "2026-05-09T08:03:59.375Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313842373,
+    "timestamp": "2026-05-09T08:04:02.373Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778313845384,
+    "timestamp": "2026-05-09T08:04:05.384Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313848384,
+    "timestamp": "2026-05-09T08:04:08.384Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313851398,
+    "timestamp": "2026-05-09T08:04:11.398Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313854455,
+    "timestamp": "2026-05-09T08:04:14.455Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313857465,
+    "timestamp": "2026-05-09T08:04:17.465Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313860463,
+    "timestamp": "2026-05-09T08:04:20.463Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313863481,
+    "timestamp": "2026-05-09T08:04:23.481Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313866486,
+    "timestamp": "2026-05-09T08:04:26.486Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313869498,
+    "timestamp": "2026-05-09T08:04:29.498Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313872579,
+    "timestamp": "2026-05-09T08:04:32.579Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778313875533,
+    "timestamp": "2026-05-09T08:04:35.533Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778313878533,
+    "timestamp": "2026-05-09T08:04:38.533Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778313881545,
+    "timestamp": "2026-05-09T08:04:41.545Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313884546,
+    "timestamp": "2026-05-09T08:04:44.546Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313887568,
+    "timestamp": "2026-05-09T08:04:47.568Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313890567,
+    "timestamp": "2026-05-09T08:04:50.567Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313893583,
+    "timestamp": "2026-05-09T08:04:53.583Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313896606,
+    "timestamp": "2026-05-09T08:04:56.606Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313899612,
+    "timestamp": "2026-05-09T08:04:59.612Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313902630,
+    "timestamp": "2026-05-09T08:05:02.630Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313905715,
+    "timestamp": "2026-05-09T08:05:05.715Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313908750,
+    "timestamp": "2026-05-09T08:05:08.750Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778313911904,
+    "timestamp": "2026-05-09T08:05:11.904Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313914758,
+    "timestamp": "2026-05-09T08:05:14.758Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313917763,
+    "timestamp": "2026-05-09T08:05:17.763Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313920769,
+    "timestamp": "2026-05-09T08:05:20.769Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313923812,
+    "timestamp": "2026-05-09T08:05:23.812Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778313926773,
+    "timestamp": "2026-05-09T08:05:26.773Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313929785,
+    "timestamp": "2026-05-09T08:05:29.785Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313932791,
+    "timestamp": "2026-05-09T08:05:32.791Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313935795,
+    "timestamp": "2026-05-09T08:05:35.795Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313938796,
+    "timestamp": "2026-05-09T08:05:38.796Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778313941809,
+    "timestamp": "2026-05-09T08:05:41.809Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313944819,
+    "timestamp": "2026-05-09T08:05:44.819Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313947822,
+    "timestamp": "2026-05-09T08:05:47.822Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778313950822,
+    "timestamp": "2026-05-09T08:05:50.822Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778313953825,
+    "timestamp": "2026-05-09T08:05:53.825Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313956838,
+    "timestamp": "2026-05-09T08:05:56.838Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313959851,
+    "timestamp": "2026-05-09T08:05:59.851Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778313962864,
+    "timestamp": "2026-05-09T08:06:02.864Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778313965873,
+    "timestamp": "2026-05-09T08:06:05.873Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313968877,
+    "timestamp": "2026-05-09T08:06:08.877Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778313971880,
+    "timestamp": "2026-05-09T08:06:11.880Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778313974882,
+    "timestamp": "2026-05-09T08:06:14.882Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778313977884,
+    "timestamp": "2026-05-09T08:06:17.884Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778313980901,
+    "timestamp": "2026-05-09T08:06:20.901Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778313983931,
+    "timestamp": "2026-05-09T08:06:23.931Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778313986916,
+    "timestamp": "2026-05-09T08:06:26.916Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778313989927,
+    "timestamp": "2026-05-09T08:06:29.927Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778313992926,
+    "timestamp": "2026-05-09T08:06:32.926Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778313995929,
+    "timestamp": "2026-05-09T08:06:35.929Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778313998936,
+    "timestamp": "2026-05-09T08:06:38.936Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314001940,
+    "timestamp": "2026-05-09T08:06:41.940Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314004947,
+    "timestamp": "2026-05-09T08:06:44.947Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314007957,
+    "timestamp": "2026-05-09T08:06:47.957Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314010967,
+    "timestamp": "2026-05-09T08:06:50.967Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314013968,
+    "timestamp": "2026-05-09T08:06:53.968Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314016970,
+    "timestamp": "2026-05-09T08:06:56.970Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314019975,
+    "timestamp": "2026-05-09T08:06:59.975Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314022978,
+    "timestamp": "2026-05-09T08:07:02.978Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314025992,
+    "timestamp": "2026-05-09T08:07:05.992Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314029002,
+    "timestamp": "2026-05-09T08:07:09.002Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314032026,
+    "timestamp": "2026-05-09T08:07:12.027Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314035035,
+    "timestamp": "2026-05-09T08:07:15.035Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314038042,
+    "timestamp": "2026-05-09T08:07:18.042Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314041057,
+    "timestamp": "2026-05-09T08:07:21.057Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314044069,
+    "timestamp": "2026-05-09T08:07:24.069Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314047077,
+    "timestamp": "2026-05-09T08:07:27.077Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314050082,
+    "timestamp": "2026-05-09T08:07:30.082Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314053087,
+    "timestamp": "2026-05-09T08:07:33.087Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314056090,
+    "timestamp": "2026-05-09T08:07:36.090Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314059090,
+    "timestamp": "2026-05-09T08:07:39.090Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314062095,
+    "timestamp": "2026-05-09T08:07:42.095Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314065148,
+    "timestamp": "2026-05-09T08:07:45.148Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314068297,
+    "timestamp": "2026-05-09T08:07:48.297Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314071342,
+    "timestamp": "2026-05-09T08:07:51.342Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314074275,
+    "timestamp": "2026-05-09T08:07:54.275Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314077271,
+    "timestamp": "2026-05-09T08:07:57.271Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314080273,
+    "timestamp": "2026-05-09T08:08:00.273Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314083277,
+    "timestamp": "2026-05-09T08:08:03.277Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 90,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314086288,
+    "timestamp": "2026-05-09T08:08:06.288Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314089301,
+    "timestamp": "2026-05-09T08:08:09.301Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314092309,
+    "timestamp": "2026-05-09T08:08:12.309Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314095311,
+    "timestamp": "2026-05-09T08:08:15.311Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314098314,
+    "timestamp": "2026-05-09T08:08:18.314Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314101320,
+    "timestamp": "2026-05-09T08:08:21.320Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314104329,
+    "timestamp": "2026-05-09T08:08:24.329Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314107333,
+    "timestamp": "2026-05-09T08:08:27.333Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314110343,
+    "timestamp": "2026-05-09T08:08:30.343Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314113351,
+    "timestamp": "2026-05-09T08:08:33.351Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314116369,
+    "timestamp": "2026-05-09T08:08:36.369Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314119378,
+    "timestamp": "2026-05-09T08:08:39.378Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314122384,
+    "timestamp": "2026-05-09T08:08:42.384Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314125396,
+    "timestamp": "2026-05-09T08:08:45.396Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314128398,
+    "timestamp": "2026-05-09T08:08:48.398Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314131411,
+    "timestamp": "2026-05-09T08:08:51.411Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314134425,
+    "timestamp": "2026-05-09T08:08:54.425Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314137428,
+    "timestamp": "2026-05-09T08:08:57.428Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314140436,
+    "timestamp": "2026-05-09T08:09:00.436Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314143438,
+    "timestamp": "2026-05-09T08:09:03.438Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314146441,
+    "timestamp": "2026-05-09T08:09:06.441Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314149459,
+    "timestamp": "2026-05-09T08:09:09.459Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314152459,
+    "timestamp": "2026-05-09T08:09:12.459Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314155524,
+    "timestamp": "2026-05-09T08:09:15.524Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314158484,
+    "timestamp": "2026-05-09T08:09:18.484Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314161488,
+    "timestamp": "2026-05-09T08:09:21.488Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314164489,
+    "timestamp": "2026-05-09T08:09:24.489Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314167493,
+    "timestamp": "2026-05-09T08:09:27.493Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 46,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314170497,
+    "timestamp": "2026-05-09T08:09:30.497Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314173511,
+    "timestamp": "2026-05-09T08:09:33.511Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314176513,
+    "timestamp": "2026-05-09T08:09:36.513Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314179522,
+    "timestamp": "2026-05-09T08:09:39.522Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778314182524,
+    "timestamp": "2026-05-09T08:09:42.524Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314185544,
+    "timestamp": "2026-05-09T08:09:45.544Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314188542,
+    "timestamp": "2026-05-09T08:09:48.542Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314191555,
+    "timestamp": "2026-05-09T08:09:51.555Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314194558,
+    "timestamp": "2026-05-09T08:09:54.558Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314197571,
+    "timestamp": "2026-05-09T08:09:57.571Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314200577,
+    "timestamp": "2026-05-09T08:10:00.577Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314203578,
+    "timestamp": "2026-05-09T08:10:03.578Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314206581,
+    "timestamp": "2026-05-09T08:10:06.581Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314209598,
+    "timestamp": "2026-05-09T08:10:09.598Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314212598,
+    "timestamp": "2026-05-09T08:10:12.598Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314215601,
+    "timestamp": "2026-05-09T08:10:15.601Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314218602,
+    "timestamp": "2026-05-09T08:10:18.602Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314221630,
+    "timestamp": "2026-05-09T08:10:21.630Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314224625,
+    "timestamp": "2026-05-09T08:10:24.625Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314227627,
+    "timestamp": "2026-05-09T08:10:27.627Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314230629,
+    "timestamp": "2026-05-09T08:10:30.629Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314233644,
+    "timestamp": "2026-05-09T08:10:33.644Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314236660,
+    "timestamp": "2026-05-09T08:10:36.660Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314239675,
+    "timestamp": "2026-05-09T08:10:39.675Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314242672,
+    "timestamp": "2026-05-09T08:10:42.672Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 90,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314245689,
+    "timestamp": "2026-05-09T08:10:45.689Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 90,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314248691,
+    "timestamp": "2026-05-09T08:10:48.691Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314251690,
+    "timestamp": "2026-05-09T08:10:51.690Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314254778,
+    "timestamp": "2026-05-09T08:10:54.778Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 9,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778314257743,
+    "timestamp": "2026-05-09T08:10:57.743Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314260754,
+    "timestamp": "2026-05-09T08:11:00.754Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314263754,
+    "timestamp": "2026-05-09T08:11:03.754Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314266756,
+    "timestamp": "2026-05-09T08:11:06.756Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314269756,
+    "timestamp": "2026-05-09T08:11:09.756Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314272759,
+    "timestamp": "2026-05-09T08:11:12.759Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314275774,
+    "timestamp": "2026-05-09T08:11:15.774Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314278774,
+    "timestamp": "2026-05-09T08:11:18.774Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314281789,
+    "timestamp": "2026-05-09T08:11:21.789Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314284790,
+    "timestamp": "2026-05-09T08:11:24.790Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314287812,
+    "timestamp": "2026-05-09T08:11:27.812Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314290807,
+    "timestamp": "2026-05-09T08:11:30.807Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314293823,
+    "timestamp": "2026-05-09T08:11:33.823Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314296833,
+    "timestamp": "2026-05-09T08:11:36.833Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314299840,
+    "timestamp": "2026-05-09T08:11:39.840Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314302842,
+    "timestamp": "2026-05-09T08:11:42.842Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314305863,
+    "timestamp": "2026-05-09T08:11:45.863Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314308858,
+    "timestamp": "2026-05-09T08:11:48.858Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314311872,
+    "timestamp": "2026-05-09T08:11:51.872Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314314876,
+    "timestamp": "2026-05-09T08:11:54.876Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314317876,
+    "timestamp": "2026-05-09T08:11:57.876Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314320883,
+    "timestamp": "2026-05-09T08:12:00.883Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314323891,
+    "timestamp": "2026-05-09T08:12:03.891Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314326903,
+    "timestamp": "2026-05-09T08:12:06.903Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314329915,
+    "timestamp": "2026-05-09T08:12:09.915Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314332915,
+    "timestamp": "2026-05-09T08:12:12.915Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314335927,
+    "timestamp": "2026-05-09T08:12:15.927Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314338943,
+    "timestamp": "2026-05-09T08:12:18.943Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 46,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314341984,
+    "timestamp": "2026-05-09T08:12:21.984Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314344959,
+    "timestamp": "2026-05-09T08:12:24.959Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314347959,
+    "timestamp": "2026-05-09T08:12:27.959Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314351007,
+    "timestamp": "2026-05-09T08:12:31.007Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314353994,
+    "timestamp": "2026-05-09T08:12:33.994Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314357004,
+    "timestamp": "2026-05-09T08:12:37.004Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314360011,
+    "timestamp": "2026-05-09T08:12:40.011Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314363016,
+    "timestamp": "2026-05-09T08:12:43.016Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314366030,
+    "timestamp": "2026-05-09T08:12:46.030Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314369044,
+    "timestamp": "2026-05-09T08:12:49.044Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314372045,
+    "timestamp": "2026-05-09T08:12:52.045Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314375058,
+    "timestamp": "2026-05-09T08:12:55.058Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314378057,
+    "timestamp": "2026-05-09T08:12:58.057Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314381063,
+    "timestamp": "2026-05-09T08:13:01.063Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314384075,
+    "timestamp": "2026-05-09T08:13:04.075Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314387145,
+    "timestamp": "2026-05-09T08:13:07.145Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314390141,
+    "timestamp": "2026-05-09T08:13:10.141Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314393144,
+    "timestamp": "2026-05-09T08:13:13.144Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314396156,
+    "timestamp": "2026-05-09T08:13:16.156Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314399160,
+    "timestamp": "2026-05-09T08:13:19.160Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314402176,
+    "timestamp": "2026-05-09T08:13:22.176Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314405178,
+    "timestamp": "2026-05-09T08:13:25.178Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314408176,
+    "timestamp": "2026-05-09T08:13:28.176Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314411182,
+    "timestamp": "2026-05-09T08:13:31.182Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314414190,
+    "timestamp": "2026-05-09T08:13:34.190Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 78,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314417194,
+    "timestamp": "2026-05-09T08:13:37.194Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314420195,
+    "timestamp": "2026-05-09T08:13:40.195Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314423210,
+    "timestamp": "2026-05-09T08:13:43.210Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314426212,
+    "timestamp": "2026-05-09T08:13:46.212Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314429217,
+    "timestamp": "2026-05-09T08:13:49.217Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314432230,
+    "timestamp": "2026-05-09T08:13:52.230Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314435230,
+    "timestamp": "2026-05-09T08:13:55.230Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314438229,
+    "timestamp": "2026-05-09T08:13:58.229Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314441244,
+    "timestamp": "2026-05-09T08:14:01.244Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314444245,
+    "timestamp": "2026-05-09T08:14:04.245Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314447250,
+    "timestamp": "2026-05-09T08:14:07.250Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314450251,
+    "timestamp": "2026-05-09T08:14:10.251Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314453265,
+    "timestamp": "2026-05-09T08:14:13.265Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314456279,
+    "timestamp": "2026-05-09T08:14:16.279Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314459288,
+    "timestamp": "2026-05-09T08:14:19.288Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314462308,
+    "timestamp": "2026-05-09T08:14:22.308Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 83,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314465317,
+    "timestamp": "2026-05-09T08:14:25.317Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314468391,
+    "timestamp": "2026-05-09T08:14:28.391Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 8,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314471362,
+    "timestamp": "2026-05-09T08:14:31.362Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314474367,
+    "timestamp": "2026-05-09T08:14:34.367Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314477703,
+    "timestamp": "2026-05-09T08:14:37.703Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314480432,
+    "timestamp": "2026-05-09T08:14:40.432Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314483428,
+    "timestamp": "2026-05-09T08:14:43.428Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314486445,
+    "timestamp": "2026-05-09T08:14:46.445Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314489462,
+    "timestamp": "2026-05-09T08:14:49.462Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778314492462,
+    "timestamp": "2026-05-09T08:14:52.462Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314495479,
+    "timestamp": "2026-05-09T08:14:55.479Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 88,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314498485,
+    "timestamp": "2026-05-09T08:14:58.485Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314501499,
+    "timestamp": "2026-05-09T08:15:01.499Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314504502,
+    "timestamp": "2026-05-09T08:15:04.502Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314507513,
+    "timestamp": "2026-05-09T08:15:07.513Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 56,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314510513,
+    "timestamp": "2026-05-09T08:15:10.513Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314513513,
+    "timestamp": "2026-05-09T08:15:13.513Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314516520,
+    "timestamp": "2026-05-09T08:15:16.520Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 52
+  },
+  {
+    "id": 1778314519532,
+    "timestamp": "2026-05-09T08:15:19.532Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314522655,
+    "timestamp": "2026-05-09T08:15:22.655Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 7,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314525619,
+    "timestamp": "2026-05-09T08:15:25.619Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 9,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314528604,
+    "timestamp": "2026-05-09T08:15:28.604Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314531617,
+    "timestamp": "2026-05-09T08:15:31.617Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314534695,
+    "timestamp": "2026-05-09T08:15:34.695Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314537666,
+    "timestamp": "2026-05-09T08:15:37.666Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314540665,
+    "timestamp": "2026-05-09T08:15:40.665Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314543696,
+    "timestamp": "2026-05-09T08:15:43.696Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 7,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314546687,
+    "timestamp": "2026-05-09T08:15:46.687Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 60,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314549696,
+    "timestamp": "2026-05-09T08:15:49.696Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314552733,
+    "timestamp": "2026-05-09T08:15:52.733Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314555734,
+    "timestamp": "2026-05-09T08:15:55.734Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314558745,
+    "timestamp": "2026-05-09T08:15:58.745Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314561751,
+    "timestamp": "2026-05-09T08:16:01.751Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314564752,
+    "timestamp": "2026-05-09T08:16:04.752Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314567766,
+    "timestamp": "2026-05-09T08:16:07.766Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314570766,
+    "timestamp": "2026-05-09T08:16:10.766Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 52,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314573770,
+    "timestamp": "2026-05-09T08:16:13.770Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314576772,
+    "timestamp": "2026-05-09T08:16:16.772Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 9,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314579786,
+    "timestamp": "2026-05-09T08:16:19.786Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314582797,
+    "timestamp": "2026-05-09T08:16:22.797Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314585803,
+    "timestamp": "2026-05-09T08:16:25.803Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314588817,
+    "timestamp": "2026-05-09T08:16:28.817Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314591847,
+    "timestamp": "2026-05-09T08:16:31.847Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314594832,
+    "timestamp": "2026-05-09T08:16:34.832Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314597834,
+    "timestamp": "2026-05-09T08:16:37.834Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314600835,
+    "timestamp": "2026-05-09T08:16:40.835Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 69,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314603835,
+    "timestamp": "2026-05-09T08:16:43.835Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 7,
+    "waterMovement": 60
+  },
+  {
+    "id": 1778314606850,
+    "timestamp": "2026-05-09T08:16:46.850Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314609888,
+    "timestamp": "2026-05-09T08:16:49.888Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314612891,
+    "timestamp": "2026-05-09T08:16:52.891Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 8,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314615975,
+    "timestamp": "2026-05-09T08:16:55.975Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 7,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314618917,
+    "timestamp": "2026-05-09T08:16:58.917Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314621927,
+    "timestamp": "2026-05-09T08:17:01.927Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314624937,
+    "timestamp": "2026-05-09T08:17:04.937Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 7,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314627939,
+    "timestamp": "2026-05-09T08:17:07.939Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314630956,
+    "timestamp": "2026-05-09T08:17:10.956Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 82,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314633961,
+    "timestamp": "2026-05-09T08:17:13.961Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314636965,
+    "timestamp": "2026-05-09T08:17:16.965Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314639979,
+    "timestamp": "2026-05-09T08:17:19.979Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 7,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314642984,
+    "timestamp": "2026-05-09T08:17:22.984Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 85,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314646161,
+    "timestamp": "2026-05-09T08:17:26.161Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 54,
+    "fishCount": 7,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314649087,
+    "timestamp": "2026-05-09T08:17:29.087Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 89,
+    "fishCount": 8,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314652096,
+    "timestamp": "2026-05-09T08:17:32.096Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 86,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314655102,
+    "timestamp": "2026-05-09T08:17:35.102Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314658109,
+    "timestamp": "2026-05-09T08:17:38.109Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314661119,
+    "timestamp": "2026-05-09T08:17:41.119Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 62,
+    "fishCount": 9,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314664128,
+    "timestamp": "2026-05-09T08:17:44.128Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 8,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314667186,
+    "timestamp": "2026-05-09T08:17:47.186Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 55,
+    "fishCount": 8,
+    "waterMovement": 49
+  },
+  {
+    "id": 1778314670183,
+    "timestamp": "2026-05-09T08:17:50.183Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 51,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314673196,
+    "timestamp": "2026-05-09T08:17:53.196Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 9,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314676211,
+    "timestamp": "2026-05-09T08:17:56.211Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 70,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314679218,
+    "timestamp": "2026-05-09T08:17:59.218Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314682482,
+    "timestamp": "2026-05-09T08:18:02.482Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314685352,
+    "timestamp": "2026-05-09T08:18:05.352Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 8,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314688352,
+    "timestamp": "2026-05-09T08:18:08.352Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314691361,
+    "timestamp": "2026-05-09T08:18:11.361Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 79,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778314694354,
+    "timestamp": "2026-05-09T08:18:14.354Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 50,
+    "fishCount": 9,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314697376,
+    "timestamp": "2026-05-09T08:18:17.376Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 68,
+    "fishCount": 8,
+    "waterMovement": 48
+  },
+  {
+    "id": 1778314700397,
+    "timestamp": "2026-05-09T08:18:20.397Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 9,
+    "waterMovement": 46
+  },
+  {
+    "id": 1778314703373,
+    "timestamp": "2026-05-09T08:18:23.373Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314706388,
+    "timestamp": "2026-05-09T08:18:26.388Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 48,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314709397,
+    "timestamp": "2026-05-09T08:18:29.397Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 7,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314712401,
+    "timestamp": "2026-05-09T08:18:32.401Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314715413,
+    "timestamp": "2026-05-09T08:18:35.413Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 53,
+    "fishCount": 8,
+    "waterMovement": 53
+  },
+  {
+    "id": 1778314718427,
+    "timestamp": "2026-05-09T08:18:38.427Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 77,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314721415,
+    "timestamp": "2026-05-09T08:18:41.415Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 66,
+    "fishCount": 7,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314724422,
+    "timestamp": "2026-05-09T08:18:44.422Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 8,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314727423,
+    "timestamp": "2026-05-09T08:18:47.423Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 73,
+    "fishCount": 9,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314730427,
+    "timestamp": "2026-05-09T08:18:50.427Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 49,
+    "fishCount": 8,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314733515,
+    "timestamp": "2026-05-09T08:18:53.515Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 8,
+    "waterMovement": 40
+  },
+  {
+    "id": 1778314736437,
+    "timestamp": "2026-05-09T08:18:56.437Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 59,
+    "fishCount": 9,
+    "waterMovement": 43
+  },
+  {
+    "id": 1778314739446,
+    "timestamp": "2026-05-09T08:18:59.446Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 71,
+    "fishCount": 8,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314742455,
+    "timestamp": "2026-05-09T08:19:02.455Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 84,
+    "fishCount": 8,
+    "waterMovement": 42
+  },
+  {
+    "id": 1778314745455,
+    "timestamp": "2026-05-09T08:19:05.455Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 80,
+    "fishCount": 9,
+    "waterMovement": 44
+  },
+  {
+    "id": 1778314748455,
+    "timestamp": "2026-05-09T08:19:08.455Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314751461,
+    "timestamp": "2026-05-09T08:19:11.461Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 7,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314754468,
+    "timestamp": "2026-05-09T08:19:14.468Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 81,
+    "fishCount": 9,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314757474,
+    "timestamp": "2026-05-09T08:19:17.474Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 87,
+    "fishCount": 9,
+    "waterMovement": 47
+  },
+  {
+    "id": 1778314760476,
+    "timestamp": "2026-05-09T08:19:20.476Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 74,
+    "fishCount": 7,
+    "waterMovement": 45
+  },
+  {
+    "id": 1778314763475,
+    "timestamp": "2026-05-09T08:19:23.475Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 57,
+    "fishCount": 8,
+    "waterMovement": 50
+  },
+  {
+    "id": 1778314766489,
+    "timestamp": "2026-05-09T08:19:26.489Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 65,
+    "fishCount": 9,
+    "waterMovement": 56
+  },
+  {
+    "id": 1778314769496,
+    "timestamp": "2026-05-09T08:19:29.496Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 67,
+    "fishCount": 8,
+    "waterMovement": 55
+  },
+  {
+    "id": 1778314772507,
+    "timestamp": "2026-05-09T08:19:32.507Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 61,
+    "fishCount": 7,
+    "waterMovement": 54
+  },
+  {
+    "id": 1778314775605,
+    "timestamp": "2026-05-09T08:19:35.605Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 75,
+    "fishCount": 7,
+    "waterMovement": 59
+  },
+  {
+    "id": 1778314778531,
+    "timestamp": "2026-05-09T08:19:38.531Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 64,
+    "fishCount": 7,
+    "waterMovement": 41
+  },
+  {
+    "id": 1778314781535,
+    "timestamp": "2026-05-09T08:19:41.535Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 76,
+    "fishCount": 9,
+    "waterMovement": 57
+  },
+  {
+    "id": 1778314784540,
+    "timestamp": "2026-05-09T08:19:44.540Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 72,
+    "fishCount": 9,
+    "waterMovement": 51
+  },
+  {
+    "id": 1778314787542,
+    "timestamp": "2026-05-09T08:19:47.542Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 63,
+    "fishCount": 8,
+    "waterMovement": 58
+  },
+  {
+    "id": 1778314790581,
+    "timestamp": "2026-05-09T08:19:50.581Z",
+    "hardwareId": "FISH-FEEDER-001",
+    "activityLevel": 58,
+    "fishCount": 9,
+    "waterMovement": 54
+  }
+]

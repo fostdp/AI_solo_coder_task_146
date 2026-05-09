@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分享的鱼缸 - 智能鱼缸投喂器</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .share-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .share-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .share-header h1 {
+            color: #0d6187;
+            margin-bottom: 10px;
+        }
+
+        .share-info {
+            background: #e8f4f8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .share-info p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .share-camera {
+            margin-bottom: 20px;
+        }
+
+        .share-feed-btn {
+            background: linear-gradient(135deg, #4ECDC4, #44A08D);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 25px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: block;
+            margin: 20px auto;
+        }
+
+        .share-feed-btn:hover:not(:disabled) {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(78, 205, 196, 0.4);
+        }
+
+        .share-feed-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .share-feed-info {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .share-limits {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .share-expired {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+
+        .share-expired h2 {
+            color: #dc3545;
+            margin-bottom: 20px;
+        }
+
+        .share-metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .share-metric {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .share-metric-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .share-metric-value {
+            color: #0d6187;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .share-logs {
+            margin-top: 30px;
+        }
+
+        .share-log-item {
+            background: white;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .share-log-time {
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div id="share-app" class="share-container"></div>
+
+    <script>
+        const shareCode = window.location.pathname.split('/').pop();
+        let shareData = null;
+        let canFeed = false;
+        let feedCooldown = false;
+
+        async function loadShareData() {
+            try {
+                const response = await fetch(`/api/share/${shareCode}/tank`);
+                const result = await response.json();
+
+                if (!result.success) {
+                    renderExpired(result.reason);
+                    return;
+                }
+
+                shareData = result;
+                canFeed = result.shareInfo.canFeed;
+                renderSharePage();
+            } catch (e) {
+                renderExpired('error');
+            }
+        }
+
+        function renderExpired(reason) {
+            const messages = {
+                expired: '分享链接已过期',
+                max_uses_reached: '分享链接使用次数已达上限',
+                invalid_link: '分享链接无效',
+                error: '加载失败'
+            };
+
+            document.getElementById('share-app').innerHTML = `
+                <div class="share-expired">
+                    <h2>🔒 ${messages[reason] || '无法访问'}</h2>
+                    <p>该分享链接可能已过期或被撤销</p>
+                    <p>请联系鱼缸主人获取新的分享链接</p>
+                </div>
+            `;
+        }
+
+        function renderSharePage() {
+            const app = document.getElementById('share-app');
+            const { data, shareInfo } = shareData;
+
+            let feedSection = '';
+            if (canFeed) {
+                const maxFeeds = shareInfo.maxFeeds;
+                const feedsUsed = data.shareStats?.feedsUsed || 0;
+                const remaining = maxFeeds ? maxFeeds - feedsUsed : null;
+                
+                feedSection = `
+                    <div class="share-camera">
+                        <h3>📹 实时画面</h3>
+                        <div class="camera-container" style="height: 300px; background: linear-gradient(180deg, #0a4a6e 0%, #0a3d5c 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">
+                            <div style="text-align: center;">
+                                <p style="font-size: 48px;">🐠🐟🐡</p>
+                                <p style="opacity: 0.7;">鱼缸摄像头画面</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="share-limits" style="display: ${maxFeeds ? 'block' : 'none'}">
+                        <p>📋 临时投喂授权</p>
+                        <p>剩余投喂次数: <strong>${remaining !== null ? remaining : '无限制'}</strong></p>
+                        <p>单次最大投喂量: <strong>${data.shareStats?.maxAmountPerFeed || 3}g</strong></p>
+                        <p>过期时间: <strong>${new Date(shareInfo.expiresAt).toLocaleString('zh-CN')}</strong></p>
+                    </div>
+
+                    <button id="share-feed-btn" class="share-feed-btn" onclick="shareFeed()">
+                        🍽️ 帮我投喂
+                    </button>
+                    <div id="share-feed-info" class="share-feed-info"></div>
+                `;
+            }
+
+            let metricsSection = '';
+            if (data.waterQuality) {
+                metricsSection = `
+                    <h3>🌡️ 水质参数</h3>
+                    <div class="share-metrics">
+                        <div class="share-metric">
+                            <div class="share-metric-label">温度</div>
+                            <div class="share-metric-value">${data.waterQuality.temperature}°C</div>
+                        </div>
+                        <div class="share-metric">
+                            <div class="share-metric-label">pH值</div>
+                            <div class="share-metric-value">${data.waterQuality.ph}</div>
+                        </div>
+                        <div class="share-metric">
+                            <div class="share-metric-label">氨氮</div>
+                            <div class="share-metric-value">${data.waterQuality.ammonia} ppm</div>
+                        </div>
+                        <div class="share-metric">
+                            <div class="share-metric-label">溶解氧</div>
+                            <div class="share-metric-value">${data.waterQuality.dissolvedOxygen} mg/L</div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            if (data.activity) {
+                metricsSection += `
+                    <h3>🐟 鱼群活动</h3>
+                    <div class="share-metrics">
+                        <div class="share-metric">
+                            <div class="share-metric-label">活动量</div>
+                            <div class="share-metric-value">${data.activity.activityLevel}%</div>
+                        </div>
+                        <div class="share-metric">
+                            <div class="share-metric-label">鱼群数量</div>
+                            <div class="share-metric-value">${data.activity.fishCount}</div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            let logsSection = '';
+            if (data.feedingLogs && data.feedingLogs.length > 0) {
+                logsSection = `
+                    <div class="share-logs">
+                        <h3>📋 最近投喂记录</h3>
+                        ${data.feedingLogs.slice(0, 5).map(log => `
+                            <div class="share-log-item">
+                                <span>${log.planName || '手动投喂'} - ${log.amount}g</span>
+                                <span class="share-log-time">${new Date(log.timestamp).toLocaleString('zh-CN')}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            }
+
+            app.innerHTML = `
+                <div class="share-header">
+                    <h1>🐠 ${data.tank.name}</h1>
+                    <p>来自朋友分享的鱼缸</p>
+                </div>
+
+                <div class="share-info">
+                    <p><strong>权限:</strong> ${shareInfo.permissionGroup === 'temporary_feeder' ? '临时投喂' : '观看'}</p>
+                    ${shareInfo.expiresAt ? `<p><strong>有效期至:</strong> ${new Date(shareInfo.expiresAt).toLocaleString('zh-CN')}</p>` : ''}
+                </div>
+
+                ${feedSection}
+                ${metricsSection}
+                ${logsSection}
+            `;
+        }
+
+        async function shareFeed() {
+            if (feedCooldown) return;
+
+            const btn = document.getElementById('share-feed-btn');
+            const info = document.getElementById('share-feed-info');
+            
+            btn.disabled = true;
+            btn.textContent = '⏳ 投喂中...';
+            feedCooldown = true;
+
+            try {
+                const response = await fetch(`/api/share/${shareCode}/feed`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ amount: 3 })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    btn.textContent = '✅ 投喂成功!';
+                    info.textContent = result.feedsRemaining !== null 
+                        ? `剩余投喂次数: ${result.feedsRemaining}` 
+                        : '';
+
+                    setTimeout(() => {
+                        loadShareData();
+                    }, 1000);
+                } else {
+                    btn.textContent = '❌ 投喂失败';
+                    const reasons = {
+                        max_feeds_reached: '投喂次数已用完',
+                        amount_exceeds_limit: `投喂量超过限制`,
+                        cooldown: '设备冷却中，请稍后',
+                        permission_denied: '没有投喂权限'
+                    };
+                    info.textContent = reasons[result.reason] || result.reason || '投喂失败';
+                }
+            } catch (e) {
+                btn.textContent = '❌ 网络错误';
+                info.textContent = '请检查网络连接';
+            }
+
+            setTimeout(() => {
+                feedCooldown = false;
+                if (btn) btn.textContent = '🍽️ 帮我投喂';
+            }, 3000);
+        }
+
+        loadShareData();
+    </script>
+</body>
+</html>

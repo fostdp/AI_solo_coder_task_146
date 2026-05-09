@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能鱼缸投喂器</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .tank-selector {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-right: 20px;
+        }
+
+        .tank-select {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 5px;
+            background: #f0f4f8;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .nav-tab {
+            padding: 10px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: all 0.3s;
+            color: #666;
+        }
+
+        .nav-tab:hover {
+            background: #e0e8f0;
+        }
+
+        .nav-tab.active {
+            background: #0d6187;
+            color: white;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .alert-badge {
+            background: #dc3545;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 12px;
+            margin-left: 5px;
+        }
+
+        .disease-alert {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .disease-alert.critical {
+            background: #f8d7da;
+            border-left-color: #dc3545;
+        }
+
+        .disease-alert-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .disease-name {
+            font-weight: bold;
+            color: #856404;
+        }
+
+        .disease-confidence {
+            background: #fff;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .disease-symptoms {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .disease-treatment {
+            background: #fff;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .disease-treatment h5 {
+            margin: 0 0 8px 0;
+            color: #155724;
+        }
+
+        .species-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .species-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .species-emoji {
+            font-size: 36px;
+        }
+
+        .species-name {
+            font-weight: bold;
+            color: #0d6187;
+        }
+
+        .species-detail {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .species-selector {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .species-chip {
+            padding: 8px 16px;
+            background: #e8f4f8;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .species-chip:hover {
+            background: #d0e8f0;
+        }
+
+        .species-chip.selected {
+            background: #0d6187;
+            color: white;
+        }
+
+        .food-recommendation {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .food-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #c8e6c9;
+        }
+
+        .food-item:last-child {
+            border-bottom: none;
+        }
+
+        .share-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .share-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .share-code {
+            background: #f0f4f8;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-weight: bold;
+            color: #0d6187;
+        }
+
+        .share-permissions {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .share-form {
+            background: #f0f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .share-form-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .share-form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .share-form-group input,
+        .share-form-group select {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .tank-form {
+            background: #f0f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tank-form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .tank-form-row label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .tank-form-row input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+        }
+
+        .alert-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .alert-actions button {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .btn-acknowledge {
+            background: #0d6187;
+            color: white;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-copy {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .copied-toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #28a745;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            display: none;
+            z-index: 2000;
+        }
+
+        .copied-toast.show {
+            display: block;
+        }
+
+        .tank-list-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .tank-list-info h4 {
+            margin: 0 0 5px 0;
+            color: #0d6187;
+        }
+
+        .tank-list-info p {
+            margin: 0;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .tank-list-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .tank-list-actions button {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .btn-edit {
+            background: #ffc107;
+            color: #333;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+
+        .empty-state-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐠 智能鱼缸投喂器</h1>
+        <div class="header-right">
+            <div class="tank-selector">
+                <label>当前鱼缸:</label>
+                <select id="tank-select" class="tank-select">
+                    <option value="default">我的鱼缸</option>
+                </select>
+                <button id="add-tank-btn" class="btn btn-secondary btn-small">+ 新鱼缸</button>
+            </div>
+            <div class="header-status">
+                <span id="hardware-status" class="status offline">
+                    <span class="status-dot"></span>
+                    设备离线
+                </span>
+                <span id="connection-status" class="status offline">
+                    <span class="status-dot"></span>
+                    未连接
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <button class="nav-tab active" data-tab="monitor">📹 监控中心</button>
+        <button class="nav-tab" data-tab="species">🐟 品种管理</button>
+        <button class="nav-tab" data-tab="health">🏥 健康预警<span id="alert-badge" class="alert-badge" style="display:none;">0</span></button>
+        <button class="nav-tab" data-tab="share">🔗 社区分享</button>
+        <button class="nav-tab" data-tab="tanks">🗄️ 鱼缸管理</button>
+    </nav>
+
+    <main class="dashboard">
+        <section id="tab-monitor" class="tab-content active">
+            <section class="camera-section">
+                <h2>📹 实时监控</h2>
+                <div class="camera-container">
+                    <canvas id="fish-tank"></canvas>
+                    <div class="camera-overlay">
+                        <span class="recording-dot"></span>
+                        <span>LIVE</span>
+                        <span class="timestamp" id="camera-time"></span>
+                    </div>
+                </div>
+                <div class="camera-controls">
+                    <button id="feed-now-btn" class="btn btn-primary">
+                        🍽️ 立即投喂
+                    </button>
+                    <div class="feed-amount">
+                        <label>投喂量 (g):</label>
+                        <input type="number" id="feed-amount" value="3" min="1" max="10" step="0.5">
+                    </div>
+                </div>
+            </section>
+
+            <section class="data-section">
+                <div class="data-card">
+                    <h3>🌡️ 水质参数</h3>
+                    <div class="metrics-grid" id="water-quality-grid">
+                        <div class="metric">
+                            <span class="metric-label">温度</span>
+                            <span class="metric-value" id="temperature">--</span>
+                            <span class="metric-unit">°C</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">pH值</span>
+                            <span class="metric-value" id="ph">--</span>
+                            <span class="metric-unit"></span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">氨氮</span>
+                            <span class="metric-value" id="ammonia">--</span>
+                            <span class="metric-unit">ppm</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">溶解氧</span>
+                            <span class="metric-value" id="dissolved-oxygen">--</span>
+                            <span class="metric-unit">mg/L</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">亚硝酸盐</span>
+                            <span class="metric-value" id="nitrite">--</span>
+                            <span class="metric-unit">ppm</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">硝酸盐</span>
+                            <span class="metric-value" id="nitrate">--</span>
+                            <span class="metric-unit">ppm</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="data-card">
+                    <h3>🐟 鱼群活动</h3>
+                    <div class="activity-display">
+                        <div class="activity-chart">
+                            <div class="activity-bar" id="activity-bar">
+                                <div class="activity-fill" id="activity-fill"></div>
+                            </div>
+                            <span class="activity-value" id="activity-level">--</span>
+                            <span class="activity-label">活动量</span>
+                        </div>
+                        <div class="activity-metrics">
+                            <div class="small-metric">
+                                <span class="small-label">鱼群数量</span>
+                                <span class="small-value" id="fish-count">--</span>
+                            </div>
+                            <div class="small-metric">
+                                <span class="small-label">水流强度</span>
+                                <span class="small-value" id="water-movement">--</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="data-card recommendation-card">
+                    <h3>💡 智能推荐</h3>
+                    <div id="recommendation-content">
+                        <p class="loading">分析中...</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="schedules-section">
+                <div class="data-card">
+                    <h3>📅 投喂计划</h3>
+                    <div class="plan-form">
+                        <input type="text" id="plan-name" placeholder="计划名称" required>
+                        <select id="plan-type">
+                            <option value="daily">每天</option>
+                        </select>
+                        <input type="time" id="plan-time" required>
+                        <input type="number" id="plan-amount" placeholder="投喂量(g)" min="1" max="10" step="0.5" value="3" required>
+                        <button id="add-plan-btn" class="btn btn-secondary">添加计划</button>
+                    </div>
+                    <div class="plans-list" id="plans-list">
+                        <p class="empty">暂无投喂计划</p>
+                    </div>
+                </div>
+
+                <div class="data-card">
+                    <h3>📋 投喂日志</h3>
+                    <div class="logs-list" id="logs-list">
+                        <p class="empty">暂无投喂记录</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="tab-species" class="tab-content">
+            <div class="data-card">
+                <h3>🐟 我的鱼缸中的鱼</h3>
+                <div class="species-selector" id="tank-species-selector">
+                    <p class="empty">加载中...</p>
+                </div>
+                <button id="save-species-btn" class="btn btn-primary">保存品种配置</button>
+            </div>
+
+            <div class="data-card">
+                <h3>🍽️ 推荐鱼粮</h3>
+                <div id="food-recommendation">
+                    <p class="loading">请先选择鱼缸中的鱼品种...</p>
+                </div>
+            </div>
+
+            <div class="data-card">
+                <h3>📚 鱼类百科</h3>
+                <div id="species-list">
+                    <p class="loading">加载中...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-health" class="tab-content">
+            <div class="data-card">
+                <h3>🏥 健康预警</h3>
+                <div id="disease-alerts">
+                    <p class="empty">暂无预警，鱼缸状态良好！</p>
+                </div>
+            </div>
+
+            <div class="data-card">
+                <h3>📖 疾病查询</h3>
+                <div style="margin-bottom: 15px;">
+                    <input type="text" id="symptom-input" placeholder="输入症状，多个症状用逗号分隔" style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ddd; box-sizing: border-box;">
+                    <button id="search-disease-btn" class="btn btn-primary" style="margin-top: 10px;">查询可能疾病</button>
+                </div>
+                <div id="disease-search-results"></div>
+            </div>
+        </section>
+
+        <section id="tab-share" class="tab-content">
+            <div class="data-card">
+                <h3>🔗 创建分享链接</h3>
+                <div class="share-form">
+                    <div class="share-form-group">
+                        <div>
+                            <label>权限类型</label>
+                            <select id="share-permission">
+                                <option value="viewer">仅观看</option>
+                                <option value="feeder">可投喂</option>
+                                <option value="temporary_feeder">临时投喂（推荐分享给朋友）</option>
+                            </select>
+                        </div>
+                        <div id="temp-feed-options" style="display:none;">
+                            <label>投喂次数限制</label>
+                            <input type="number" id="share-max-feeds" value="1" min="1" max="10">
+                        </div>
+                    </div>
+                    <div class="share-form-group">
+                        <div>
+                            <label>有效期</label>
+                            <select id="share-duration">
+                                <option value="3600000">1小时</option>
+                                <option value="86400000" selected>1天</option>
+                                <option value="604800000">7天</option>
+                                <option value="2592000000">30天</option>
+                                <option value="">永久</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>朋友昵称（可选）</label>
+                            <input type="text" id="share-friend-name" placeholder="给这条分享起个名字">
+                        </div>
+                    </div>
+                    <button id="create-share-btn" class="btn btn-primary">生成分享链接</button>
+                </div>
+            </div>
+
+            <div class="data-card">
+                <h3>📋 我的分享</h3>
+                <div id="share-links-list">
+                    <p class="empty">暂无分享链接</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-tanks" class="tab-content">
+            <div class="data-card">
+                <h3>🗄️ 我的鱼缸</h3>
+                <div id="tanks-list">
+                    <p class="empty">加载中...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="notification" class="notification"></div>
+    <div id="copied-toast" class="copied-toast">已复制!</div>
+
+    <div id="tank-modal" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="tank-modal-title">添加鱼缸</h3>
+                <button class="modal-close" onclick="closeTankModal()">&times;</button>
+            </div>
+            <div class="tank-form">
+                <div class="tank-form-row">
+                    <div>
+                        <label>鱼缸名称</label>
+                        <input type="text" id="modal-tank-name" placeholder="例如：客厅鱼缸">
+                    </div>
+                    <div>
+                        <label>位置</label>
+                        <input type="text" id="modal-tank-location" placeholder="例如：客厅">
+                    </div>
+                </div>
+                <div class="tank-form-row">
+                    <div>
+                        <label>容量 (L)</label>
+                        <input type="number" id="modal-tank-capacity" value="100" min="1">
+                    </div>
+                    <div>
+                        <label>目标温度 (°C)</label>
+                        <input type="number" id="modal-tank-temp" value="26" min="18" max="32">
+                    </div>
+                </div>
+                <div class="tank-form-row">
+                    <div>
+                        <label>目标pH值</label>
+                        <input type="number" id="modal-tank-ph" value="7.2" min="6" max="9" step="0.1">
+                    </div>
+                    <div>
+                        <label>描述</label>
+                        <input type="text" id="modal-tank-description" placeholder="可选描述">
+                    </div>
+                </div>
+                <button id="save-tank-btn" class="btn btn-primary" style="width:100%;">保存</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
